@@ -1,0 +1,17 @@
+california · família jisa_fd_abl_A5_siren_vs_A4q_siren__static (957b195cb74193eb)
+  pooled A4q_siren 27.8900 · A5_siren 28.0968
+  cat A5_siren vs A4q_siren: +0.1608 [-0.1760, +0.5040] 90% · p_NI=0.0000 · NON_INFERIOR · δ*=+0.1760
+      +0.1608 [-0.1760, +0.5040] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: non_inferior · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.1760 · inferior abaixo de -0.5040 · TOST a partir de 0.3400
+      eixo de execução (§10.2): ±0.3431 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.3400 contra projetado [0.05, 0.3] · MDE@80% 0.5791 · ganho do pareamento 1.5×
+      mínimo de usuários por classe: 2080
+        classe 0: -2.7374 pp (0.3183 → 0.2909, 14943 usuários)
+        classe 1: +0.8964 pp (0.2688 → 0.2777, 7878 usuários)
+        classe 2: +1.5692 pp (0.3432 → 0.3589, 22486 usuários)
+        classe 3: +0.7540 pp (0.1415 → 0.1490, 2080 usuários)
+        classe 4: -0.1791 pp (0.2220 → 0.2202, 6146 usuários)
+        classe 5: -0.6226 pp (0.5319 → 0.5257, 27805 usuários)
+        classe 6: +1.7676 pp (0.1266 → 0.1443, 3170 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

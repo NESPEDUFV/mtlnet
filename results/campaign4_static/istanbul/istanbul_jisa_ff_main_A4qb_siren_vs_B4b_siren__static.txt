@@ -1,0 +1,17 @@
+istanbul · família jisa_ff_main_A4qb_siren_vs_B4b_siren__static (f47cce13b8e116ae)
+  pooled B4b_siren 28.9727 · A4qb_siren 29.2636
+  cat A4qb_siren vs B4b_siren: +0.2413 [-0.1218, +0.5977] 90% · p_NI=0.0000 · NON_INFERIOR · δ*=+0.1218
+      +0.2413 [-0.1218, +0.5977] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: non_inferior · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.1218 · inferior abaixo de -0.5977 · TOST a partir de 0.3597
+      eixo de execução (§10.2): ±0.1410 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.3597 contra projetado [0.05, 0.3] · MDE@80% 0.6127 · ganho do pareamento 1.4×
+      mínimo de usuários por classe: 1445
+        classe 0: +1.2588 pp (0.5261 → 0.5387, 12394 usuários)
+        classe 1: +1.0703 pp (0.0961 → 0.1068, 2616 usuários)
+        classe 2: -0.4279 pp (0.4106 → 0.4064, 9891 usuários)
+        classe 3: -0.4000 pp (0.1950 → 0.1910, 1445 usuários)
+        classe 4: +0.2617 pp (0.1904 → 0.1930, 3928 usuários)
+        classe 5: -0.2735 pp (0.3635 → 0.3608, 8144 usuários)
+        classe 6: +0.5468 pp (0.2463 → 0.2517, 2818 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

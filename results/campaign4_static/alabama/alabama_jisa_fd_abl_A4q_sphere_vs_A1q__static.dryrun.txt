@@ -1,0 +1,12 @@
+alabama · ensaio de jisa_fd_abl_A4q_sphere_vs_A1q__static (3be2955eede3dd0d)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_fd_abl_A4q_sphere_vs_A1q__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:A4q_sphere-vs-A1q
+  partições      6, uma por execução: 638c356b, 6deab14a, a469348e, aa42add8, e14b05d3, e97d5fad
+  A1q            réplicas [2000, 2001, 2003, 2007, 2013, 2100] · 23309 linhas · identidades ['5a5dedfafb06', '5f17a0e13348', '8a071a42634a', '9964bfb92c37', '9fac462a330d', 'a04dd34a3dbb']
+  A4q_sphere         réplicas [2000, 2001, 2003, 2007, 2013, 2100] · 23309 linhas · identidades ['00cbed4ef8dd', '1bb541594584', '3051bb0dc8cc', '55f83fa99497', '9f50eb674805', 'd094875eff32']
+  train_labels   {'A1q': 5, 'A4q_sphere': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=6 execuções [(2000, 2000), (2001, 2001), (2003, 2003), (2007, 2007), (2013, 2013), (2100, 2100)] · pair_base=2000 ([design] da receita)
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

@@ -1,0 +1,35 @@
+18:49:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (4cda1059082e, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:49:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (9231b8d05451, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:49:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (a37c85b24ecb, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:49:30 WARNING mtlcheck.eval.ledger: (098f68f28614, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+18:49:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (098f68f28614, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:49:30 WARNING mtlcheck.eval.ledger: (3e62f1778c3a, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+18:49:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (3e62f1778c3a, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:49:30 WARNING mtlcheck.eval.ledger: (df9a9324f8de, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+18:49:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (df9a9324f8de, florida) em 2026-11-02 — o teste externo deste par está gasto
+florida · família jisa_fd_abl_A4q_siren_vs_A2q_siren (984c63f3e5ba0d9a)
+  pooled A2q_siren 30.9891 · A4q_siren 31.7756
+  cat A4q_siren vs A2q_siren: +0.7827 [+0.6207, +0.9433] 90% · p_NI=0.0000 · SUPERIOR · δ*=-0.6207
+      +0.7827 [+0.6207, +0.9433] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.6207 · inferior abaixo de -0.9433 · TOST a partir de 0.1613
+      eixo de execução (§10.2): ±0.4843 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.1613 contra projetado [0.05, 0.3] · MDE@80% 0.2747 · ganho do pareamento 3.1×
+      mínimo de usuários por classe: 3983
+        classe 0: +0.7904 pp (0.2409 → 0.2488, 4796 usuários)
+        classe 1: +0.4157 pp (0.2524 → 0.2565, 6217 usuários)
+        classe 2: +0.6818 pp (0.3634 → 0.3702, 10610 usuários)
+        classe 3: +2.2312 pp (0.1442 → 0.1665, 3983 usuários)
+        classe 4: -0.2787 pp (0.1310 → 0.1282, 4924 usuários)
+        classe 5: +1.0430 pp (0.3862 → 0.3966, 7218 usuários)
+        classe 6: +0.6219 pp (0.6512 → 0.6575, 12168 usuários)
+  pooled A2q_siren 72.4553 · A4q_siren 72.6812
+  reg A4q_siren vs A2q_siren: +0.2260 [+0.1527, +0.3015] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-0.1527
+      +0.2260 [+0.1527, +0.3015] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.1527 · inferior abaixo de -0.3015 · TOST a partir de 0.0744
+      eixo de execução (§10.2): ±0.3478 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.0744 contra projetado [0.05, 0.3] · MDE@80% 0.1267 · ganho do pareamento 6.7×
+      A2q_siren: ood_fraction 0.0075 · ood_hit_rate 0.0221 · full 0.7244 · indist 0.7298
+      A4q_siren: ood_fraction 0.0075 · ood_hit_rate 0.0202 · full 0.7267 · indist 0.7321
+  CO-PRIMÁRIA: HELD — reg superior ∧ cat superior, ambos a α cheio

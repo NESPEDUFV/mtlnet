@@ -1,0 +1,12 @@
+istanbul · ensaio de jisa_ff_main_A4qb_siren_vs_B4b_siren__static (f47cce13b8e116ae)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_ff_main_A4qb_siren_vs_B4b_siren__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:A4qb_siren-vs-B4b_siren
+  partições      6, uma por execução: 5db28fa5, 60a175ee, 6e34bc41, 802f10b5, 8b2f3c37, f7d63bca
+  A4qb_siren         réplicas [0, 1, 3, 7, 13, 100] · 104150 linhas · identidades ['1e2629edb11a', '3c7297d4209f', '7547e087c7ca', 'e5f57e714708', 'f3af82d5b78d', 'f66dbdf7083c']
+  B4b_siren         réplicas [0, 1, 3, 7, 13, 100] · 104150 linhas · identidades ['065e871725a6', '12541f7e45dd', '3cc4d97fabdc', '6f88f4e6a1ff', '818ddc1d8f0c', 'b6f518da9a16']
+  train_labels   {'A4qb_siren': 5, 'B4b_siren': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=6 execuções [(0, 0), (1, 1), (3, 3), (7, 7), (13, 13), (100, 100)]
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

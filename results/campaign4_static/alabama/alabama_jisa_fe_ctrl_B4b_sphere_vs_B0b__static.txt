@@ -1,0 +1,17 @@
+alabama · família jisa_fe_ctrl_B4b_sphere_vs_B0b__static (0b75aa872d16a8b6)
+  pooled B0b 22.3202 · B4b_sphere 25.2048
+  cat B4b_sphere vs B0b: +3.0473 [+2.3080, +4.0393] 90% · p_NI=0.0000 · SUPERIOR · δ*=-2.3080
+      +3.0473 [+2.3080, +4.0393] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -2.3080 · inferior abaixo de -4.0393 · TOST a partir de 0.8657
+      eixo de execução (§10.2): ±0.4292 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.8657 contra projetado [0.05, 0.3] · MDE@80% 1.4745 · ganho do pareamento 0.6×
+      mínimo de usuários por classe: 240
+        classe 0: +2.2944 pp (0.3247 → 0.3476, 1858 usuários)
+        classe 1: +2.3903 pp (0.1517 → 0.1756, 866 usuários)
+        classe 2: +0.5105 pp (0.3551 → 0.3602, 2905 usuários)
+        classe 3: +7.3083 pp (0.0455 → 0.1185, 240 usuários)
+        classe 4: +0.0814 pp (0.1590 → 0.1598, 920 usuários)
+        classe 5: +4.6916 pp (0.3879 → 0.4348, 2966 usuários)
+        classe 6: +2.9159 pp (0.1386 → 0.1678, 703 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

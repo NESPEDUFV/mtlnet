@@ -1,0 +1,38 @@
+07:06:27 WARNING mtlcheck.eval.ledger: (098a632a32c2, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:06:27 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (098a632a32c2, california) em 2026-11-13 — o teste externo deste par está gasto
+07:06:27 WARNING mtlcheck.eval.ledger: (1bdecee11a69, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:06:27 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (1bdecee11a69, california) em 2026-11-13 — o teste externo deste par está gasto
+07:06:27 WARNING mtlcheck.eval.ledger: (6ce4e1ec61b5, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:06:27 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (6ce4e1ec61b5, california) em 2026-11-13 — o teste externo deste par está gasto
+07:06:27 WARNING mtlcheck.eval.ledger: (fa61428f5347, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:06:27 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (fa61428f5347, california) em 2026-11-13 — o teste externo deste par está gasto
+07:06:27 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0b57fdc86471, california) em 2026-11-13 — o teste externo deste par está gasto
+07:06:27 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (1df1c13a9a9d, california) em 2026-11-13 — o teste externo deste par está gasto
+07:06:27 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (585930f2395d, california) em 2026-11-13 — o teste externo deste par está gasto
+07:06:27 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (6095f09fd25a, california) em 2026-11-13 — o teste externo deste par está gasto
+california · família jisa_fe_main_A4q_siren_vs_B4b_siren (27c1919b429c8145)
+  pooled B4b_siren 30.2326 · A4q_siren 28.7642
+  cat A4q_siren vs B4b_siren: -1.4793 [-1.6106, -1.3483] 90% · p_NI=1.0000 · INFERIOR · δ*=+1.6106
+      -1.4793 [-1.6106, -1.3483] (90%) vs margin ±1.0: INFERIOR (interval below −1.0)
+      sensibilidade: δ=0.5: inferior · δ=1.0: inferior
+      δ crítico: não-inferior acima de +1.6106 · inferior abaixo de +1.3483 · TOST a partir de 0.1312
+      eixo de execução (§10.2): ±0.3260 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.1312 contra projetado [0.05, 0.3] · MDE@80% 0.2234 · ganho do pareamento 3.8×
+      mínimo de usuários por classe: 8157
+        classe 0: -2.1587 pp (0.2827 → 0.2611, 12029 usuários)
+        classe 1: -1.2555 pp (0.1790 → 0.1664, 12219 usuários)
+        classe 2: -1.9652 pp (0.4780 → 0.4584, 23820 usuários)
+        classe 3: -1.0699 pp (0.0838 → 0.0731, 8157 usuários)
+        classe 4: -2.7481 pp (0.2287 → 0.2012, 10874 usuários)
+        classe 5: -0.1948 pp (0.3693 → 0.3674, 15327 usuários)
+        classe 6: -0.8861 pp (0.4947 → 0.4859, 20508 usuários)
+  pooled B4b_siren 59.7029 · A4q_siren 60.0343
+  reg A4q_siren vs B4b_siren: +0.3314 [+0.2778, +0.3848] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-0.2778
+      +0.3314 [+0.2778, +0.3848] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.2778 · inferior abaixo de -0.3848 · TOST a partir de 0.0535
+      eixo de execução (§10.2): ±0.1695 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.0535 contra projetado [0.05, 0.3] · MDE@80% 0.0911 · ganho do pareamento 9.3×
+      B4b_siren: ood_fraction 0.0040 · ood_hit_rate 0.0091 · full 0.5970 · indist 0.5994
+      A4q_siren: ood_fraction 0.0040 · ood_hit_rate 0.0117 · full 0.6003 · indist 0.6027
+  CO-PRIMÁRIA: NOT_HELD — cat inferior

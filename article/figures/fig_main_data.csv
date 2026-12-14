@@ -1,0 +1,13 @@
+dataset,encoder,P,cls_delta,cls_lo,cls_hi,cls_verdict,cat_delta,cat_lo,cat_hi,cat_verdict,reg_delta,reg_lo,reg_hi,reg_verdict
+Alabama,SIREN,6,2.98,1.84,4.27,superior,-1.97,-2.78,-1.03,inferior,26.57,25.34,28.0,superior
+Alabama,Sphere2Vec-M,6,2.33,1.18,3.62,superior,-2.49,-3.36,-1.6,inferior,26.63,25.47,28.0,superior
+Arizona,SIREN,6,2.48,1.26,3.71,superior,-1.25,-1.81,-0.7,inconclusive,26.55,25.27,28.2,superior
+Arizona,Sphere2Vec-M+,4,1.78,0.56,3.02,superior,-0.42,-1.00,0.18,non-inferior,26.40,25.13,28.09,superior
+Istanbul,SIREN,6,0.72,0.16,1.30,superior,2.67,2.41,2.94,superior,14.2,13.85,14.61,superior
+Istanbul,Sphere2Vec-M+,6,-0.50,-1.04,0.03,inconclusive,2.75,2.49,3.01,superior,13.90,13.56,14.30,superior
+Florida,SIREN,6,1.26,0.59,1.98,superior,-0.04,-0.33,0.21,non-inferior,21.97,21.15,22.94,superior
+Florida,Sphere2Vec-M,6,0.10,-0.62,0.85,non-inferior,0.3,0.03,0.56,non-inferior,22.04,21.25,22.99,superior
+California,SIREN,4,0.79,0.28,1.33,superior,0.69,0.51,0.87,superior,28.66,28.09,29.29,superior
+California,Sphere2Vec-M,4,-0.87,-1.38,-0.36,inconclusive,1.52,1.32,1.73,superior,28.67,28.11,29.3,superior
+Texas,SIREN,4,2.69,2.16,3.23,superior,2.04,1.87,2.20,superior,23.85,23.16,24.76,superior
+Texas,Sphere2Vec-M,4,1.35,0.81,1.89,superior,2.49,2.29,2.65,superior,23.92,23.24,24.81,superior

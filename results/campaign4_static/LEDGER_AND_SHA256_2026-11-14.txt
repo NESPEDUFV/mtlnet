@@ -1,0 +1,259 @@
+# Ledger lines and sha256 of the reads of 2026-11-13/14 (fetched unopened; sha256 box == copy for every file)
+
+## Ledger lines (verbatim, box LEDGER.txt)
+
+QUEUE NOTE 2026-11-13 22:47:49: Mac static cells of AL/AZ/IST (90 dirs, arms B0b A4q_siren A4q_sphere B4b_siren B4b_sphere A4qb_siren A4qb_sphere) staged to /dados/poimtlnet/output_jisa/_static_from_mac for the static read; sha256 Mac == box: ok
+G4C4 STATIC READ roots built: 38 (state, family) lines OK (/dados/poimtlnet/output_jisa/_logs/static_roots_build.log) 2026-11-13 23:11:19
+G4C4 STATIC READ dry-runs passed for every non-Texas line of scope_first.txt 2026-11-13 23:12:31
+G4C4 STATIC READ book backup: /dados/poimtlnet/output_jisa/_logs/READ_LEDGER.json.bak_20261113_231232_pre_static (795 entries) 2026-11-13 23:12:32
+G4C4 STATIC READ START mtlcheck=dd0f116 scope=scope_first.txt (38 lines) delta_static=1.0 (author 2026-11-13; log.md 22:32 UTC) 2026-11-13 23:12:32
+G4C4 STATIC READ alabama jisa_fd_main_A4q_siren_vs_B0b rc=0 wall=43s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_fd_main_A4q_siren_vs_B0b__static.txt (book: 795 -> 807 entries) 2026-11-13 23:13:15
+G4C4 STATIC READ alabama jisa_fd_main_A4q_sphere_vs_B0b rc=0 wall=43s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_fd_main_A4q_sphere_vs_B0b__static.txt (book: 807 -> 819 entries) 2026-11-13 23:13:58
+G4C4 STATIC READ alabama jisa_fe_main_A4q_siren_vs_B4b_siren rc=0 wall=43s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt (book: 819 -> 831 entries) 2026-11-13 23:14:42
+G4C4 STATIC READ alabama jisa_fe_main_A4q_sphere_vs_B4b_sphere rc=0 wall=44s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.txt (book: 831 -> 843 entries) 2026-11-13 23:15:26
+G4C4 STATIC READ alabama jisa_fe_ctrl_B4b_siren_vs_B0b rc=0 wall=44s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt (book: 843 -> 855 entries) 2026-11-13 23:16:10
+G4C4 STATIC READ alabama jisa_fe_ctrl_B4b_sphere_vs_B0b rc=0 wall=43s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.txt (book: 855 -> 867 entries) 2026-11-13 23:16:53
+G4C4 STATIC READ alabama jisa_ff_main_A4qb_siren_vs_B4b_siren rc=0 wall=43s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.txt (book: 867 -> 879 entries) 2026-11-13 23:17:36
+G4C4 STATIC READ alabama jisa_ff_main_A4qb_sphere_vs_B4b_sphere rc=0 wall=43s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_ff_main_A4qb_sphere_vs_B4b_sphere__static.txt (book: 879 -> 891 entries) 2026-11-13 23:18:19
+G4C4 STATIC READ alabama jisa_ff_asym_A4qb_siren_vs_A4q_siren rc=0 wall=43s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.txt (book: 891 -> 903 entries) 2026-11-13 23:19:02
+G4C4 STATIC READ alabama jisa_ff_asym_A4qb_sphere_vs_A4q_sphere rc=0 wall=43s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/alabama_jisa_ff_asym_A4qb_sphere_vs_A4q_sphere__static.txt (book: 903 -> 915 entries) 2026-11-13 23:19:45
+G4C4 STATIC READ arizona jisa_fd_main_A4q_siren_vs_B0b rc=0 wall=57s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/arizona_jisa_fd_main_A4q_siren_vs_B0b__static.txt (book: 915 -> 927 entries) 2026-11-13 23:20:42
+G4C4 STATIC READ arizona jisa_fe_main_A4q_siren_vs_B4b_siren rc=0 wall=57s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/arizona_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt (book: 927 -> 939 entries) 2026-11-13 23:21:39
+G4C4 STATIC READ arizona jisa_fe_ctrl_B4b_siren_vs_B0b rc=0 wall=39s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/arizona_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt (book: 939 -> 947 entries) 2026-11-13 23:22:18
+G4C4 STATIC READ arizona jisa_ff_main_A4qb_siren_vs_B4b_siren rc=0 wall=57s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/arizona_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.txt (book: 947 -> 959 entries) 2026-11-13 23:23:15
+G4C4 STATIC READ arizona jisa_ff_asym_A4qb_siren_vs_A4q_siren rc=0 wall=57s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/arizona_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.txt (book: 959 -> 971 entries) 2026-11-13 23:24:12
+G4C4 STATIC READ istanbul jisa_fd_main_A4q_siren_vs_B0b rc=0 wall=195s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/istanbul_jisa_fd_main_A4q_siren_vs_B0b__static.txt (book: 971 -> 983 entries) 2026-11-13 23:27:27
+G4C4 STATIC READ istanbul jisa_fe_main_A4q_siren_vs_B4b_siren rc=0 wall=198s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/istanbul_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt (book: 983 -> 995 entries) 2026-11-13 23:30:46
+G4C4 STATIC READ istanbul jisa_fe_ctrl_B4b_siren_vs_B0b rc=0 wall=197s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/istanbul_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt (book: 995 -> 1007 entries) 2026-11-13 23:34:03
+G4C4 STATIC READ istanbul jisa_ff_main_A4qb_siren_vs_B4b_siren rc=0 wall=198s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/istanbul_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.txt (book: 1007 -> 1019 entries) 2026-11-13 23:37:21
+G4C4 STATIC READ istanbul jisa_ff_asym_A4qb_siren_vs_A4q_siren rc=0 wall=197s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/istanbul_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.txt (book: 1019 -> 1031 entries) 2026-11-13 23:40:38
+G4C4 STATIC READ florida jisa_fd_main_A4q_siren_vs_B0b rc=0 wall=141s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_fd_main_A4q_siren_vs_B0b__static.txt (book: 1031 -> 1043 entries) 2026-11-13 23:42:59
+G4C4 STATIC READ florida jisa_fd_main_A4q_sphere_vs_B0b rc=0 wall=140s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_fd_main_A4q_sphere_vs_B0b__static.txt (book: 1043 -> 1055 entries) 2026-11-13 23:45:19
+G4C4 STATIC READ florida jisa_fe_main_A4q_siren_vs_B4b_siren rc=0 wall=92s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt (book: 1055 -> 1063 entries) 2026-11-13 23:46:51
+G4C4 STATIC READ florida jisa_fe_main_A4q_sphere_vs_B4b_sphere rc=0 wall=93s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.txt (book: 1063 -> 1071 entries) 2026-11-13 23:48:24
+G4C4 STATIC READ florida jisa_fe_ctrl_B4b_siren_vs_B0b rc=0 wall=140s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt (book: 1071 -> 1083 entries) 2026-11-13 23:50:44
+G4C4 STATIC READ florida jisa_fe_ctrl_B4b_sphere_vs_B0b rc=0 wall=139s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.txt (book: 1083 -> 1095 entries) 2026-11-13 23:53:03
+G4C4 STATIC READ florida jisa_ff_main_A4qb_siren_vs_B4b_siren rc=0 wall=93s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.txt (book: 1095 -> 1103 entries) 2026-11-13 23:54:36
+G4C4 STATIC READ florida jisa_ff_main_A4qb_sphere_vs_B4b_sphere rc=0 wall=140s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_ff_main_A4qb_sphere_vs_B4b_sphere__static.txt (book: 1103 -> 1115 entries) 2026-11-13 23:56:56
+G4C4 STATIC READ florida jisa_ff_asym_A4qb_siren_vs_A4q_siren rc=0 wall=92s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.txt (book: 1115 -> 1123 entries) 2026-11-13 23:58:28
+G4C4 STATIC READ florida jisa_ff_asym_A4qb_sphere_vs_A4q_sphere rc=0 wall=92s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/florida_jisa_ff_asym_A4qb_sphere_vs_A4q_sphere__static.txt (book: 1123 -> 1131 entries) 2026-11-14 00:00:00
+G4C4 STATIC READ california jisa_fd_main_A4q_siren_vs_B0b rc=0 wall=208s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/california_jisa_fd_main_A4q_siren_vs_B0b__static.txt (book: 1131 -> 1139 entries) 2026-11-14 00:03:28
+G4C4 STATIC READ california jisa_fd_main_A4q_sphere_vs_B0b rc=0 wall=212s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/california_jisa_fd_main_A4q_sphere_vs_B0b__static.txt (book: 1139 -> 1147 entries) 2026-11-14 00:07:00
+G4C4 STATIC READ california jisa_fe_main_A4q_siren_vs_B4b_siren rc=0 wall=208s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/california_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt (book: 1147 -> 1155 entries) 2026-11-14 00:10:28
+G4C4 STATIC READ california jisa_fe_main_A4q_sphere_vs_B4b_sphere rc=0 wall=210s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/california_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.txt (book: 1155 -> 1163 entries) 2026-11-14 00:13:58
+G4C4 STATIC READ california jisa_fe_ctrl_B4b_siren_vs_B0b rc=0 wall=208s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/california_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt (book: 1163 -> 1171 entries) 2026-11-14 00:17:26
+G4C4 STATIC READ california jisa_fe_ctrl_B4b_sphere_vs_B0b rc=0 wall=150s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/california_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.txt (book: 1171 -> 1177 entries) 2026-11-14 00:19:56
+G4C4 STATIC READ texas jisa_fd_main_A4q_siren_vs_B0b rc=0 wall=2s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fd_main_A4q_siren_vs_B0b__static.DESCRIPTIVE_P2.txt (book: 1177 -> 1181 entries) 2026-11-14 00:19:59
+G4C4 STATIC READ texas jisa_fd_main_A4q_sphere_vs_B0b rc=0 wall=2s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fd_main_A4q_sphere_vs_B0b__static.DESCRIPTIVE_P2.txt (book: 1181 -> 1185 entries) 2026-11-14 00:20:01
+G4C4 STATIC READ DONE 2026-11-14 00:20:01
+G4C4 DESCRIPTIVE READ texas fe book backup: /dados/poimtlnet/output_jisa/_logs/READ_LEDGER.json.bak_20261114_002034_pre_tx_descriptive_fe (1185 entries) 2026-11-14 00:20:34
+G4C4 DESCRIPTIVE READ texas fe START mtlcheck=dd0f116 instrument=ded23634 pairs=0,7 (author 2026-11-13: descriptive, P=2, not confirmatory; beside a cell) 2026-11-14 00:20:34
+G4C4 DESCRIPTIVE READ texas fe jisa_fe_main_A4q_siren_vs_B4b_siren rc=0 wall=14s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fe_main_A4q_siren_vs_B4b_siren.DESCRIPTIVE_P2.txt (book /dados/poimtlnet/mtlcheck_compare/mtlcheck/studies/READ_LEDGER.json: 1185 -> 1189 entries, study jisa_fe_main_A4q_siren_vs_B4b_siren__descriptive_p2) 2026-11-14 00:20:48
+G4C4 DESCRIPTIVE READ texas fe jisa_fe_main_A4q_sphere_vs_B4b_sphere rc=0 wall=13s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fe_main_A4q_sphere_vs_B4b_sphere.DESCRIPTIVE_P2.txt (book /dados/poimtlnet/mtlcheck_compare/mtlcheck/studies/READ_LEDGER.json: 1189 -> 1193 entries, study jisa_fe_main_A4q_sphere_vs_B4b_sphere__descriptive_p2) 2026-11-14 00:21:01
+G4C4 DESCRIPTIVE READ texas fe jisa_fe_ctrl_B4b_siren_vs_B0b rc=0 wall=14s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fe_ctrl_B4b_siren_vs_B0b.DESCRIPTIVE_P2.txt (book /dados/poimtlnet/mtlcheck_compare/mtlcheck/studies/READ_LEDGER.json: 1193 -> 1197 entries, study jisa_fe_ctrl_B4b_siren_vs_B0b__descriptive_p2) 2026-11-14 00:21:15
+G4C4 DESCRIPTIVE READ texas fe jisa_fe_ctrl_B4b_sphere_vs_B0b rc=0 wall=13s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fe_ctrl_B4b_sphere_vs_B0b.DESCRIPTIVE_P2.txt (book /dados/poimtlnet/mtlcheck_compare/mtlcheck/studies/READ_LEDGER.json: 1197 -> 1201 entries, study jisa_fe_ctrl_B4b_sphere_vs_B0b__descriptive_p2) 2026-11-14 00:21:28
+G4C4 DESCRIPTIVE READ texas fe DONE 2026-11-14 00:21:28
+G4C4 STATIC READ roots built: 4 (state, family) lines OK (/dados/poimtlnet/output_jisa/_logs/static_roots_build.log) 2026-11-14 00:22:36
+G4C4 STATIC READ dry-runs passed for every non-Texas line of scope_texas_fe.txt 2026-11-14 00:22:36
+G4C4 STATIC READ book backup: /dados/poimtlnet/output_jisa/_logs/READ_LEDGER.json.bak_20261114_002236_pre_static (1201 entries) 2026-11-14 00:22:36
+G4C4 STATIC READ START mtlcheck=dd0f116 scope=scope_texas_fe.txt (4 lines) delta_static=1.0 (author 2026-11-13; log.md 22:32 UTC) 2026-11-14 00:22:36
+G4C4 STATIC READ texas jisa_fe_main_A4q_siren_vs_B4b_siren rc=0 wall=2s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fe_main_A4q_siren_vs_B4b_siren__static.DESCRIPTIVE_P2.txt (book: 1201 -> 1205 entries) 2026-11-14 00:22:38
+G4C4 STATIC READ texas jisa_fe_main_A4q_sphere_vs_B4b_sphere rc=0 wall=3s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.DESCRIPTIVE_P2.txt (book: 1205 -> 1209 entries) 2026-11-14 00:22:41
+G4C4 STATIC READ texas jisa_fe_ctrl_B4b_siren_vs_B0b rc=0 wall=2s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fe_ctrl_B4b_siren_vs_B0b__static.DESCRIPTIVE_P2.txt (book: 1209 -> 1213 entries) 2026-11-14 00:22:43
+G4C4 STATIC READ texas jisa_fe_ctrl_B4b_sphere_vs_B0b rc=0 wall=2s out=/dados/poimtlnet/output_jisa/_logs/g4_c4_reads/texas_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.DESCRIPTIVE_P2.txt (book: 1213 -> 1217 entries) 2026-11-14 00:22:45
+G4C4 STATIC READ DONE 2026-11-14 00:22:45
+
+## sha256 (full), box == copy
+
+### static pass, scope_first.txt -> results/campaign4_static/<state>/ (+ dry-runs, book backup in _book/)
+69d9be6ddc39dbdcab9fb35e3ace8b7c1fa7eebedb9735058edd2e0639ad3d57  g4_c4_reads/alabama_jisa_fd_main_A4q_siren_vs_B0b__static.txt
+f71588d117c10655cfcb78cd90c1e759f943763bb881c13008eca10b687c4bfb  g4_c4_reads/alabama_jisa_fd_main_A4q_sphere_vs_B0b__static.txt
+7156283888fecea4131517cbc0f3537e9e908fde4c9f3eeffd974acb79ec7843  g4_c4_reads/alabama_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt
+338e13d26df465871537af3d02b3a62aa6330a402fbb9c40f9974b112f9d1b8b  g4_c4_reads/alabama_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.txt
+55efb0f40d98d000e45733a67811e55896104aeb0c3829a76348560f3efc6fcb  g4_c4_reads/alabama_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt
+45e27c29d832f9f36b5cc18ee5b40bc36867f673ed8dab30ee26e2cc15a792ce  g4_c4_reads/alabama_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.txt
+dcee4cfe531923a5f961e9be5ce3d5e7df8f833167d868482e019d2d43912134  g4_c4_reads/alabama_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.txt
+28dd79f26a56b5883708f2041b0ff04b52eb584cb4369f1d8d9c5048e85c5f74  g4_c4_reads/alabama_jisa_ff_asym_A4qb_sphere_vs_A4q_sphere__static.txt
+34407ba08df0e3ef9eb76ba6b57140ecee1802880a2b0ad0558d6164fc5e213a  g4_c4_reads/alabama_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.txt
+57d820f0992b3cab85cc2e30f1c6cf685097c2562867728bcd7cf36a64d362ac  g4_c4_reads/alabama_jisa_ff_main_A4qb_sphere_vs_B4b_sphere__static.txt
+f04512b9a72295414c9192404fe747827600561d52c8e73e56bfc0a0c7b3dcd9  g4_c4_reads/arizona_jisa_fd_main_A4q_siren_vs_B0b__static.txt
+20edb10a61d0aed0617ec12523c494af6b4618c9ed50b7f373d63bc74e24b213  g4_c4_reads/arizona_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt
+4e187642f098e4a9d404e9ef7fe69624fdc4cd194c2484fd114464d2463b9116  g4_c4_reads/arizona_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt
+1f1bab9a66c7018c58adc8c767018ed38bf99dfabe1af1ec7645b70b66ce1207  g4_c4_reads/arizona_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.txt
+40973d101153c157b9834edc0d2f164e26b41d3b0b70b4064e1e4812da7baadd  g4_c4_reads/arizona_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.txt
+a126c7de7adc58985f2aed69d6e293412bfdca3c43cfd4d423d91810966fdd6b  g4_c4_reads/california_jisa_fd_main_A4q_siren_vs_B0b__static.txt
+29b534cc11bee8f6fc462e5b6a56387e12da3f9be6da009cf4d8509dc4144422  g4_c4_reads/california_jisa_fd_main_A4q_sphere_vs_B0b__static.txt
+de94995d7b30289cce8552abdb968d152076918083ce657c1900b0785db81013  g4_c4_reads/california_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt
+de78252161a1af0c77d6a6d2741203a0bfb05032526541af5eadbde47710c38d  g4_c4_reads/california_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.txt
+70f27ffd06417182ac53cf90df2180725525d9a0c0ae66d6e52506c49ed27853  g4_c4_reads/california_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt
+328700f40689acd8042f13bfa2a67d8498adbd50225dbec07bf225aa602b9975  g4_c4_reads/california_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.txt
+5a15226108ee67965b9aac1e8e0d05663998cc48ceae8057af7af331604ac6e1  g4_c4_reads/florida_jisa_fd_main_A4q_siren_vs_B0b__static.txt
+1f5e41331a0f65be856bba853e2185bf71052f08ee4001d20902cd6904d31072  g4_c4_reads/florida_jisa_fd_main_A4q_sphere_vs_B0b__static.txt
+b99b26f4cb48f35a6e263e8a2b8400d206fbc7a5163cca7ae24ee382150b0167  g4_c4_reads/florida_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt
+d5b7768127091d1c5684e3d96c080c7796313105961341690e02535d4ad44b36  g4_c4_reads/florida_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.txt
+36813ca61776f99f6752c24fac3dfd7c0bd85b5fb49cb5ba5eacfad09006f57c  g4_c4_reads/florida_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt
+14f9f2c91dbcb1dd0f2a9cb551e9ecdedc88626f9752ddcf36d895f1bba18db9  g4_c4_reads/florida_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.txt
+5dd8177329b2431872575bd3bfa6be5f661c7187872958447b95f847204a9580  g4_c4_reads/florida_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.txt
+fe0ad7df022ac637cfd2362c3c567e90d5a9066a449b3f0b63f617949e04eb72  g4_c4_reads/florida_jisa_ff_asym_A4qb_sphere_vs_A4q_sphere__static.txt
+5af9fdf7d14b52346ad43df51a4c22ba22143eaa35c0d14452d65d5a5c63ab08  g4_c4_reads/florida_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.txt
+e8d1af1e657d5ab04938efd303a18fb19c798023a969ac448e63cc1910fa6f77  g4_c4_reads/florida_jisa_ff_main_A4qb_sphere_vs_B4b_sphere__static.txt
+c488794fcaad173eb9435a92cec24ae5148bf803b59bb9b10ef1f009b4860bb3  g4_c4_reads/istanbul_jisa_fd_main_A4q_siren_vs_B0b__static.txt
+76f7bc488284e4af625e5592b03ca1ec8d603a3b0cd4c01db119b64634f9edf9  g4_c4_reads/istanbul_jisa_fe_ctrl_B4b_siren_vs_B0b__static.txt
+a053c40bd073568c1cece9422835911836c13804bc1debaa1cf14d8a0bdc4347  g4_c4_reads/istanbul_jisa_fe_main_A4q_siren_vs_B4b_siren__static.txt
+e2514a1bf5260b4ff40f1f83d83658beeccf094ceb84b23fa2f03584995809de  g4_c4_reads/istanbul_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.txt
+ac26a560e7cd7c9391c84a3a77fb30d3a95764913ec0aee25c1e073f8df7632e  g4_c4_reads/istanbul_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.txt
+15445848bce13fd2368357b33be1897399c3601bc56b43907ca8cbfae77be006  g4_c4_reads/texas_jisa_fd_main_A4q_siren_vs_B0b__static.DESCRIPTIVE_P2.txt
+903e1cd55a128cd67a995816119bfccf1fc9585ef6382c33d63d11eab0024e71  g4_c4_reads/texas_jisa_fd_main_A4q_sphere_vs_B0b__static.DESCRIPTIVE_P2.txt
+2e1c653d321feeda4a9a32a00a575a523189bd5691267ba62036c38a2f1571b0  g4_c4_reads/alabama_jisa_fd_main_A4q_siren_vs_B0b__static.dryrun.txt
+1429b8872677790cfbcb5c3874911c099ba5b77298ee31094519598f351a2a0d  g4_c4_reads/alabama_jisa_fd_main_A4q_sphere_vs_B0b__static.dryrun.txt
+1f833757e9341b07b89f0ea99698c4f7a19d91160e63581aded7aaf91fb7454f  g4_c4_reads/alabama_jisa_fe_ctrl_B4b_siren_vs_B0b__static.dryrun.txt
+a791f76d2e9d8495e6aba8d34f840368f291674aa3c5ccad89fad6c8d69d9589  g4_c4_reads/alabama_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.dryrun.txt
+5b6ca81ed150c8abe25adc6f2472813403a6bc2025654a852a46487ecb9f9b74  g4_c4_reads/alabama_jisa_fe_main_A4q_siren_vs_B4b_siren__static.dryrun.txt
+8b09890439bcae06a6473ef7469f2bcfbd8dac8664d7f9c72164f58a03c54a79  g4_c4_reads/alabama_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.dryrun.txt
+8a58984bf116570258ed2d6112f693344b82c60802411c41f0cff22ee9a473bb  g4_c4_reads/alabama_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.dryrun.txt
+d49d3115235c2c3362d720627fe21068f7d5aff26259218c9ce336bd0e849d75  g4_c4_reads/alabama_jisa_ff_asym_A4qb_sphere_vs_A4q_sphere__static.dryrun.txt
+6a9ad1a177b692cb4d449e77d1101d5663016a0e238573c51530a651562d6613  g4_c4_reads/alabama_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.dryrun.txt
+ddf1620bc4550fe7f530b35a6277b366a4c0f83eea9e996c8ce300a13aac8f6f  g4_c4_reads/alabama_jisa_ff_main_A4qb_sphere_vs_B4b_sphere__static.dryrun.txt
+e41db07af6ea024e436dcc25ba436801b0475f3eeff030e661fc86b35414388e  g4_c4_reads/arizona_jisa_fd_main_A4q_siren_vs_B0b__static.dryrun.txt
+03527263791bf8c10f724aaf6c52ee1e5a106d5011ec9964736d408609eef482  g4_c4_reads/arizona_jisa_fe_ctrl_B4b_siren_vs_B0b__static.dryrun.txt
+21bd1d495e37f5b1441a29cc1497fe6dc286989854f4dc9d1cdc766ecd9d556d  g4_c4_reads/arizona_jisa_fe_main_A4q_siren_vs_B4b_siren__static.dryrun.txt
+402f9ba6374c34eb7d8823cdd27aef0d99503308deb2ac1ac37bc1608da4ee34  g4_c4_reads/arizona_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.dryrun.txt
+87435368d51d8a120f869197e7f7f71a76f5568fd80c708eb65dfe839a94989f  g4_c4_reads/arizona_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.dryrun.txt
+a86b6ac5668eb9ef3b06668bf9454536643fafbc778dd9106c638795fe599e6e  g4_c4_reads/california_jisa_fd_main_A4q_siren_vs_B0b__static.dryrun.txt
+85a160eea36cb6205490f9e02583a4d220e711514b64f44b2410d638823b1054  g4_c4_reads/california_jisa_fd_main_A4q_sphere_vs_B0b__static.dryrun.txt
+57ccac23dde913edb8574f7d227c2993bf87005f08b8d79b21ef1c8fabe17e26  g4_c4_reads/california_jisa_fe_ctrl_B4b_siren_vs_B0b__static.dryrun.txt
+92d917b094c0d46cd3ec94de673faa6572809e63f2d8dfbdf52f3bf803b26cdf  g4_c4_reads/california_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.dryrun.txt
+3f8d00f2e22fd1cf80acc135d4e1000878870e6fd4b8affb253952a6b5265ed2  g4_c4_reads/california_jisa_fe_main_A4q_siren_vs_B4b_siren__static.dryrun.txt
+1937a0a7f29e3ec9da41fe364b9f5e8a514cb8e92233db24710dada9796c1afd  g4_c4_reads/california_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.dryrun.txt
+82e4fe26a8722212425f11f0bfa5ec7fb0d793ad6caa3aaa9aed9f1a0a967e4b  g4_c4_reads/florida_jisa_fd_main_A4q_siren_vs_B0b__static.dryrun.txt
+ab01da637a04cc1369c7ed2545271d8e7b92a2c85583323e4c4a71439ccd46e4  g4_c4_reads/florida_jisa_fd_main_A4q_sphere_vs_B0b__static.dryrun.txt
+4cac9cb915e37a1bdd8e9e5b85129c8a4efe91d14167c544c9344e284f026bef  g4_c4_reads/florida_jisa_fe_ctrl_B4b_siren_vs_B0b__static.dryrun.txt
+23e78ebe9ac878756e26007874b187db6e879080fa362357b3e18409483a6708  g4_c4_reads/florida_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.dryrun.txt
+917eacae843a74dea819050460128c7fa933f20099decd81fde3a1bf16012427  g4_c4_reads/florida_jisa_fe_main_A4q_siren_vs_B4b_siren__static.dryrun.txt
+33aaf948d82b47679a94aac2cb97f5431e826cc9aaffcd9e2ca3ed0dac6da95d  g4_c4_reads/florida_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.dryrun.txt
+9cffeae42588a5751e730e4b5b724a711c154fcf064d9651f0ff5b4c26940e05  g4_c4_reads/florida_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.dryrun.txt
+45f5d9364e84fd5ebc46c38e5fd62d9415fff071bec37e7957b3b625785f45f2  g4_c4_reads/florida_jisa_ff_asym_A4qb_sphere_vs_A4q_sphere__static.dryrun.txt
+7ae1d23b30e5589d678c5cafed695344f9b352e9cc76a16caf2e1e8110a31a6d  g4_c4_reads/florida_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.dryrun.txt
+15c9afa6d1315a1febc02048a2b85ad2bc939d09cbd667dc14333d41bcabc578  g4_c4_reads/florida_jisa_ff_main_A4qb_sphere_vs_B4b_sphere__static.dryrun.txt
+c1abff0ba5f101c24d2b93a126139114ad116ef30f640fcd44818a72ebde6511  g4_c4_reads/istanbul_jisa_fd_main_A4q_siren_vs_B0b__static.dryrun.txt
+cc76c9c5d7b56fc90969c2f69b220653d7886493e95ece4a7a182b89fb261187  g4_c4_reads/istanbul_jisa_fe_ctrl_B4b_siren_vs_B0b__static.dryrun.txt
+d3ade04bec0e17938118476f52ba035285cfd31c83c6234f4dfccbda2fbeebcd  g4_c4_reads/istanbul_jisa_fe_main_A4q_siren_vs_B4b_siren__static.dryrun.txt
+bdf531883247c49b041eaac6c72a0741dd57df1bd3d3bf4e8907cd6db195e72c  g4_c4_reads/istanbul_jisa_ff_asym_A4qb_siren_vs_A4q_siren__static.dryrun.txt
+7d16bd4f26d97b6ff82839c0e2dfd26b3d0711eccdf8e87adc091d13d6639ad4  g4_c4_reads/istanbul_jisa_ff_main_A4qb_siren_vs_B4b_siren__static.dryrun.txt
+ef003305078e9802eaeef61045b22e4f2e8bede848ef55b75bfd2838fe531a02  READ_LEDGER.json.bak_20261113_231232_pre_static
+
+### Texas fe descriptive read -> results/campaign4/texas/
+7b905ebd0e9a8684f4245f11a15acad3e7a099ec080983ef7d82a0d068d66c93  g4_c4_reads/texas_jisa_fe_ctrl_B4b_siren_vs_B0b.DESCRIPTIVE_P2.txt
+9a60fe6f99b18bf970a0d29281eda6118300a4407caee54da13afff1d8acff9e  g4_c4_reads/texas_jisa_fe_ctrl_B4b_sphere_vs_B0b.DESCRIPTIVE_P2.txt
+eeba7876a3d9bcfaec315e73a6c714a7c4ce2f34c23f300a8e04228b7df0132c  g4_c4_reads/texas_jisa_fe_main_A4q_siren_vs_B4b_siren.DESCRIPTIVE_P2.txt
+7c3ab41500dae046871445007f442f4a59dc7bc3e83ab7174397adc3dd609aa0  g4_c4_reads/texas_jisa_fe_main_A4q_sphere_vs_B4b_sphere.DESCRIPTIVE_P2.txt
+58d8022f5ff084cb960f61061b86240a4ef59d651ed26a0ec993de734808d908  READ_LEDGER.json.bak_20261114_002034_pre_tx_descriptive_fe
+
+### static pass, scope_texas_fe.txt -> results/campaign4_static/texas/ (book backup in _book/)
+4bff166ec228aff66f5ccfe438ddaa68f711766914eb701fc74ed082a704de0f  g4_c4_reads/texas_jisa_fe_ctrl_B4b_siren_vs_B0b__static.DESCRIPTIVE_P2.txt
+c665be2beb3e6d12f8422560661b283d3a0bd6f1bf7617ec5820a83bfb6f7a02  g4_c4_reads/texas_jisa_fe_ctrl_B4b_sphere_vs_B0b__static.DESCRIPTIVE_P2.txt
+d089584a812689af601283ba2c18126e47671841f3d85d8c187239db0d44ed47  g4_c4_reads/texas_jisa_fe_main_A4q_siren_vs_B4b_siren__static.DESCRIPTIVE_P2.txt
+91b5a78cba7434434b5583d2a0a7043a09ff55c7f50520688d433b20b50e5f3a  g4_c4_reads/texas_jisa_fe_main_A4q_sphere_vs_B4b_sphere__static.DESCRIPTIVE_P2.txt
+a10a734de7721d48cab0c6dc1507413cb2c491bff1db0852d777441fc9c6412f  READ_LEDGER.json.bak_20261114_002236_pre_static
+
+# Ablation pass (scope_ablation.txt, 30 lines), 2026-11-14
+
+## Ledger lines
+G4C4 STATIC READ roots built: 30 (state, family) lines OK (static_roots_build.log) 2026-11-14 00:41:49
+G4C4 STATIC READ dry-runs passed for every non-Texas line of scope_ablation.txt 2026-11-14 00:42:49
+G4C4 STATIC READ book backup: READ_LEDGER.json.bak_20261114_004249_pre_static (1217 entries) 2026-11-14 00:42:49
+G4C4 STATIC READ START mtlcheck=dd0f116 scope=scope_ablation.txt (30 lines) delta_static=1.0 (author 2026-11-13; log.md 22:32 UTC) 2026-11-14 00:42:49
+G4C4 STATIC READ alabama jisa_fd_abl_A4q_siren_vs_A1q rc=0 wall=43s out=alabama_jisa_fd_abl_A4q_siren_vs_A1q__static.txt (book: 1217 -> 1229 entries) 2026-11-14 00:43:32
+G4C4 STATIC READ alabama jisa_fd_abl_A4q_siren_vs_A2q_siren rc=0 wall=43s out=alabama_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt (book: 1229 -> 1241 entries) 2026-11-14 00:44:15
+G4C4 STATIC READ alabama jisa_fd_abl_A4q_siren_vs_A3q rc=0 wall=43s out=alabama_jisa_fd_abl_A4q_siren_vs_A3q__static.txt (book: 1241 -> 1253 entries) 2026-11-14 00:44:58
+G4C4 STATIC READ alabama jisa_fd_abl_A4q_sphere_vs_A1q rc=0 wall=43s out=alabama_jisa_fd_abl_A4q_sphere_vs_A1q__static.txt (book: 1253 -> 1265 entries) 2026-11-14 00:45:41
+G4C4 STATIC READ alabama jisa_fd_abl_A4q_sphere_vs_A2q_sphere rc=0 wall=43s out=alabama_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.txt (book: 1265 -> 1277 entries) 2026-11-14 00:46:24
+G4C4 STATIC READ alabama jisa_fd_abl_A4q_sphere_vs_A3q rc=0 wall=43s out=alabama_jisa_fd_abl_A4q_sphere_vs_A3q__static.txt (book: 1277 -> 1289 entries) 2026-11-14 00:47:07
+G4C4 STATIC READ alabama jisa_fd_abl_A5_siren_vs_A4q_siren rc=0 wall=44s out=alabama_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt (book: 1289 -> 1301 entries) 2026-11-14 00:47:51
+G4C4 STATIC READ alabama jisa_fd_abl_A5_sphere_vs_A4q_sphere rc=0 wall=43s out=alabama_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.txt (book: 1301 -> 1313 entries) 2026-11-14 00:48:34
+G4C4 STATIC READ arizona jisa_fd_abl_A4q_siren_vs_A1q rc=0 wall=31s out=arizona_jisa_fd_abl_A4q_siren_vs_A1q__static.txt (book: 1313 -> 1319 entries) 2026-11-14 00:49:05
+G4C4 STATIC READ arizona jisa_fd_abl_A4q_siren_vs_A2q_siren rc=0 wall=57s out=arizona_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt (book: 1319 -> 1331 entries) 2026-11-14 00:50:02
+G4C4 STATIC READ arizona jisa_fd_abl_A4q_siren_vs_A3q rc=0 wall=39s out=arizona_jisa_fd_abl_A4q_siren_vs_A3q__static.txt (book: 1331 -> 1339 entries) 2026-11-14 00:50:41
+G4C4 STATIC READ arizona jisa_fd_abl_A5_siren_vs_A4q_siren rc=0 wall=56s out=arizona_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt (book: 1339 -> 1351 entries) 2026-11-14 00:51:38
+G4C4 STATIC READ istanbul jisa_fd_abl_A4q_siren_vs_A1q rc=0 wall=125s out=istanbul_jisa_fd_abl_A4q_siren_vs_A1q__static.txt (book: 1351 -> 1359 entries) 2026-11-14 00:53:43
+G4C4 STATIC READ istanbul jisa_fd_abl_A4q_siren_vs_A2q_siren rc=0 wall=199s out=istanbul_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt (book: 1359 -> 1371 entries) 2026-11-14 00:57:02
+G4C4 STATIC READ istanbul jisa_fd_abl_A4q_siren_vs_A3q rc=0 wall=124s out=istanbul_jisa_fd_abl_A4q_siren_vs_A3q__static.txt (book: 1371 -> 1379 entries) 2026-11-14 00:59:06
+G4C4 STATIC READ istanbul jisa_fd_abl_A5_siren_vs_A4q_siren rc=0 wall=196s out=istanbul_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt (book: 1379 -> 1391 entries) 2026-11-14 01:02:23
+G4C4 STATIC READ florida jisa_fd_abl_A4q_siren_vs_A1q rc=0 wall=71s out=florida_jisa_fd_abl_A4q_siren_vs_A1q__static.txt (book: 1391 -> 1397 entries) 2026-11-14 01:03:34
+G4C4 STATIC READ florida jisa_fd_abl_A4q_siren_vs_A2q_siren rc=0 wall=72s out=florida_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt (book: 1397 -> 1403 entries) 2026-11-14 01:04:46
+G4C4 STATIC READ florida jisa_fd_abl_A4q_siren_vs_A3q rc=0 wall=94s out=florida_jisa_fd_abl_A4q_siren_vs_A3q__static.txt (book: 1403 -> 1411 entries) 2026-11-14 01:06:20
+G4C4 STATIC READ florida jisa_fd_abl_A4q_sphere_vs_A1q rc=0 wall=92s out=florida_jisa_fd_abl_A4q_sphere_vs_A1q__static.txt (book: 1411 -> 1419 entries) 2026-11-14 01:07:52
+G4C4 STATIC READ florida jisa_fd_abl_A4q_sphere_vs_A2q_sphere rc=0 wall=139s out=florida_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.txt (book: 1419 -> 1431 entries) 2026-11-14 01:10:11
+G4C4 STATIC READ florida jisa_fd_abl_A4q_sphere_vs_A3q rc=0 wall=72s out=florida_jisa_fd_abl_A4q_sphere_vs_A3q__static.txt (book: 1431 -> 1437 entries) 2026-11-14 01:11:23
+G4C4 STATIC READ florida jisa_fd_abl_A5_siren_vs_A4q_siren rc=0 wall=93s out=florida_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt (book: 1437 -> 1445 entries) 2026-11-14 01:12:56
+G4C4 STATIC READ florida jisa_fd_abl_A5_sphere_vs_A4q_sphere rc=0 wall=140s out=florida_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.txt (book: 1445 -> 1457 entries) 2026-11-14 01:15:16
+G4C4 STATIC READ california jisa_fd_abl_A4q_siren_vs_A2q_siren rc=0 wall=209s out=california_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt (book: 1457 -> 1465 entries) 2026-11-14 01:18:45
+G4C4 STATIC READ california jisa_fd_abl_A4q_siren_vs_A3q rc=0 wall=209s out=california_jisa_fd_abl_A4q_siren_vs_A3q__static.txt (book: 1465 -> 1473 entries) 2026-11-14 01:22:14
+G4C4 STATIC READ california jisa_fd_abl_A4q_sphere_vs_A2q_sphere rc=0 wall=209s out=california_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.txt (book: 1473 -> 1481 entries) 2026-11-14 01:25:43
+G4C4 STATIC READ california jisa_fd_abl_A4q_sphere_vs_A3q rc=0 wall=210s out=california_jisa_fd_abl_A4q_sphere_vs_A3q__static.txt (book: 1481 -> 1489 entries) 2026-11-14 01:29:13
+G4C4 STATIC READ california jisa_fd_abl_A5_siren_vs_A4q_siren rc=0 wall=206s out=california_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt (book: 1489 -> 1497 entries) 2026-11-14 01:32:39
+G4C4 STATIC READ california jisa_fd_abl_A5_sphere_vs_A4q_sphere rc=0 wall=209s out=california_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.txt (book: 1497 -> 1505 entries) 2026-11-14 01:36:08
+G4C4 STATIC READ DONE 2026-11-14 01:36:08
+
+## sha256 (full), box == copy
+ff139a4de95b2f1f83d8ffe3d60472a958128d5510ffb0e51ea75e1822bbc993  g4_c4_reads/alabama_jisa_fd_abl_A4q_siren_vs_A1q__static.txt
+012b210791898616494754dce460e4c9ab9d2b54bdd0480ee6bf0daefe986122  g4_c4_reads/alabama_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt
+40bf8c7c75d1e1c3fa991382b2d2f34543bb2f713627d972777df4125c327ac5  g4_c4_reads/alabama_jisa_fd_abl_A4q_siren_vs_A3q__static.txt
+d70631aeb17709a073356dd0e6577b8850f32b4db8b308e387972433c88beeaa  g4_c4_reads/alabama_jisa_fd_abl_A4q_sphere_vs_A1q__static.txt
+696859af8ce5f9a09d890a49db87b8c0ea32060d1b6f8648aa8b694afa1b2945  g4_c4_reads/alabama_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.txt
+7e85a3228df0b44727ad2be0608b13d73adfe85d2ba267703b0d42e86eee3195  g4_c4_reads/alabama_jisa_fd_abl_A4q_sphere_vs_A3q__static.txt
+2eab23bfc7c3d308bf1bafc8d9ea4b1237394c932fd137fbc77ef8c442548811  g4_c4_reads/alabama_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt
+007e50c75b933c89063f1fd1703d6dd9b42ea1a47663b56e4cd19441da93c12f  g4_c4_reads/alabama_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.txt
+7c4f6b2629bb01f40412f802d4b9f7e41afff828b2a59247c1d5e09c70aed46f  g4_c4_reads/arizona_jisa_fd_abl_A4q_siren_vs_A1q__static.txt
+47674ed2a64e6aa6762031c90ad13c0039e5a16dc201dcdcaa3baeeb64c5ca59  g4_c4_reads/arizona_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt
+97b34c5e071025795b19e3f398d74c7fca47107c6ae2be93e70fb2baedd112bc  g4_c4_reads/arizona_jisa_fd_abl_A4q_siren_vs_A3q__static.txt
+177fee09194485d67a516811bc2e2b2700883954619952dd3c0e20291a943f2a  g4_c4_reads/arizona_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt
+ecae5790fbe7b1fb9bc13c79217b3426b1ac91fd3ecf381b0ad66c2acd3bfc3a  g4_c4_reads/california_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt
+0f17bb97c7113f66bd76593fc6579ee071b21391ed17055059ead0e359455c53  g4_c4_reads/california_jisa_fd_abl_A4q_siren_vs_A3q__static.txt
+221eda098e0c9b9a3236506e997f07af52a259e15bc0c1e7c817ffd83f98685d  g4_c4_reads/california_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.txt
+85702892c46c546e9fe69a8a467c6cece783719d3023060fe9e43b9ae1cdb54f  g4_c4_reads/california_jisa_fd_abl_A4q_sphere_vs_A3q__static.txt
+15f465db851d8ebca2074b2256977df3b4e879fcdf29f6378868434a021b9ca4  g4_c4_reads/california_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt
+ff19f632d85303ab8aa1b7e6cb2c87f1506a0307d08e5c13f9931ae486b96b33  g4_c4_reads/california_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.txt
+bab28d248506ad9a4af2c8ec85c27121326384f31fb2955b9ba10378eaec6a07  g4_c4_reads/florida_jisa_fd_abl_A4q_siren_vs_A1q__static.txt
+de400d454b27f7fb68f003e8c68a0460fe32d9ded3790a584a047b9271af5445  g4_c4_reads/florida_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt
+47f1e4d39fea1dbdd4c4869b178efaaebc86150151273d83400b7a1948b2a33f  g4_c4_reads/florida_jisa_fd_abl_A4q_siren_vs_A3q__static.txt
+74c95ec8f542c4b293e32183b970c9ab4581ab548ab49aea3beb5c418f391358  g4_c4_reads/florida_jisa_fd_abl_A4q_sphere_vs_A1q__static.txt
+7fce6bf4493e6afbd8ffe59b779a0b35c6500261f476f69452025afd657a5081  g4_c4_reads/florida_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.txt
+f412938af88873836ca4d120df5beb48decfd0ac2ca0cb085b49fdedfa61930c  g4_c4_reads/florida_jisa_fd_abl_A4q_sphere_vs_A3q__static.txt
+29338cf916c7677522074ad376f83bc86f016779e6ef3b69105e51ba7b316d3f  g4_c4_reads/florida_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt
+a0b75b4d9bd36aa0ada058062d33f2f75f8d936c77834b514f0c480a6b71e6ab  g4_c4_reads/florida_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.txt
+91c5bb7aaaf0f0abd2b9958e8cf6077f2a8004304dc602b1e544d7111159a4a7  g4_c4_reads/istanbul_jisa_fd_abl_A4q_siren_vs_A1q__static.txt
+b9022072bf8dd09be373dab54cde585d2b9e679fae1983abfb8787a227d20834  g4_c4_reads/istanbul_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.txt
+bdd7bd689c4a7cb54bde841a97606fb1de99f62d51270e5594e7095f30c99411  g4_c4_reads/istanbul_jisa_fd_abl_A4q_siren_vs_A3q__static.txt
+8bafb191e4ca612751f66c68838c549942aec5b472930cabf3c8e164ad061776  g4_c4_reads/istanbul_jisa_fd_abl_A5_siren_vs_A4q_siren__static.txt
+639f76a8011b1d7961c16ac856a5d4d25e70062cf7e18b38fc616de6f997ea0a  g4_c4_reads/alabama_jisa_fd_abl_A4q_siren_vs_A1q__static.dryrun.txt
+0b7cf2df2b0b6e71ff94c6d1dd288378911ee57740d7ebddd6d255d4475c7a92  g4_c4_reads/alabama_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.dryrun.txt
+bc82c0ec6aec8ba35ad6d558e1d91044f0c218902f0b77f767f1de6f2560fdad  g4_c4_reads/alabama_jisa_fd_abl_A4q_siren_vs_A3q__static.dryrun.txt
+f7226bae0dc2f7fc1c1d37eb19d580127db1e6709b3008bc75f69b33984e8f8b  g4_c4_reads/alabama_jisa_fd_abl_A4q_sphere_vs_A1q__static.dryrun.txt
+f41669b946b0292ad8c6594d9413f0a5db2d7c6016fa10bc519b2d63af9e98f6  g4_c4_reads/alabama_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.dryrun.txt
+4a488e6e0e75748e772d17ac2eff905a59dbaa10e3e3e9bb6428a012022935f7  g4_c4_reads/alabama_jisa_fd_abl_A4q_sphere_vs_A3q__static.dryrun.txt
+19103b345e6968efcbcbfa30629e1452de643a31a2124ee53d66d211b1854625  g4_c4_reads/alabama_jisa_fd_abl_A5_siren_vs_A4q_siren__static.dryrun.txt
+411110ca91eb46c8948754fb5ba249291000528e8691627e23c80ddedec8f272  g4_c4_reads/alabama_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.dryrun.txt
+e1d36a783bc8597fab59144a07aafff1a33aeed2dcf6582e33bb3f9a407d28d4  g4_c4_reads/arizona_jisa_fd_abl_A4q_siren_vs_A1q__static.dryrun.txt
+2549a8d9113fb069fe108f9bcecaf4aa52271ee0bf133be477cae3ecf1dd2732  g4_c4_reads/arizona_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.dryrun.txt
+189235645b03f37f50821fc70b3c10768b860e2844c2c7ec540ea6e40021dda6  g4_c4_reads/arizona_jisa_fd_abl_A4q_siren_vs_A3q__static.dryrun.txt
+e5b04c22bac40b3fa8f8a3628952b804d21d8655c10e06892c3ea1a2715f6205  g4_c4_reads/arizona_jisa_fd_abl_A5_siren_vs_A4q_siren__static.dryrun.txt
+b2e2fa21fef92cf8d55adc94af8eb826f18afb4d70b7d99decd8adb7bbbbbe62  g4_c4_reads/california_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.dryrun.txt
+aedd82df8a4fe074d4cc1b66cb17fecd640fa677978ab8006f0da117a16b6b58  g4_c4_reads/california_jisa_fd_abl_A4q_siren_vs_A3q__static.dryrun.txt
+b29bc475d6a1fe43bb9fc6a5babf8394fe4d1703162239b5182080b830931d69  g4_c4_reads/california_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.dryrun.txt
+3295a2405899a0df1a7f74d05ab98a423a1d785a7b0d0e8145db7115043f0f72  g4_c4_reads/california_jisa_fd_abl_A4q_sphere_vs_A3q__static.dryrun.txt
+7960ca03f6c0173f0bb9bab57ff7582f3512ab0ac953da36729331e5bf62ca6d  g4_c4_reads/california_jisa_fd_abl_A5_siren_vs_A4q_siren__static.dryrun.txt
+79bd40474429b0ba2a60d9b4f93d0cf7563f5180142b49550e9c05af7329b947  g4_c4_reads/california_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.dryrun.txt
+e5fa4e922046dda8347c91866f905277689d0ce8863a3d67cca4abc16555d555  g4_c4_reads/florida_jisa_fd_abl_A4q_siren_vs_A1q__static.dryrun.txt
+008dfbea38279a755e89260379cf50ff85c4716ed22066f3a1ea5f179726c5e9  g4_c4_reads/florida_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.dryrun.txt
+53bb622a396da0260b45e77e8446e633465971ab5d763f7b162907dd72ceef03  g4_c4_reads/florida_jisa_fd_abl_A4q_siren_vs_A3q__static.dryrun.txt
+ea70219320378a1f8f8c38b2d4481638ae8ac71b027b812390acd11702caf680  g4_c4_reads/florida_jisa_fd_abl_A4q_sphere_vs_A1q__static.dryrun.txt
+9f08b19d6ebec536fe4391058e52ab5eca66d41b1606c6eeaeed6fabe00380d7  g4_c4_reads/florida_jisa_fd_abl_A4q_sphere_vs_A2q_sphere__static.dryrun.txt
+1d18ff3488786733af424c840e57765c8b14bb9ad4108130d877989996036661  g4_c4_reads/florida_jisa_fd_abl_A4q_sphere_vs_A3q__static.dryrun.txt
+6567a1cbf604afabfc3c0d3b7e97f05a78c1e271bb07e8dd4e9f530106dc41b3  g4_c4_reads/florida_jisa_fd_abl_A5_siren_vs_A4q_siren__static.dryrun.txt
+07f9787d8d366981b155bbad69595059523ff4d2f1f61cb7e197a61084f2fbd2  g4_c4_reads/florida_jisa_fd_abl_A5_sphere_vs_A4q_sphere__static.dryrun.txt
+0d836bc61e6389cc7678bb3e3543c7da79589b45acc78241cc3584958067295b  g4_c4_reads/istanbul_jisa_fd_abl_A4q_siren_vs_A1q__static.dryrun.txt
+d52c11153f49ba414c3e557dba51da5799ba3f66fcdfe4974419d5cbb8b0419c  g4_c4_reads/istanbul_jisa_fd_abl_A4q_siren_vs_A2q_siren__static.dryrun.txt
+88272d044675cf053f85471759a84f4679e75bd1d1b70eb41308e947a61b546a  g4_c4_reads/istanbul_jisa_fd_abl_A4q_siren_vs_A3q__static.dryrun.txt
+4c999e8d3db51819a2babda806d8bccf787bc00a16f66ff2953834de8f3a66ac  g4_c4_reads/istanbul_jisa_fd_abl_A5_siren_vs_A4q_siren__static.dryrun.txt
+90d36e3ca60ecd66b03527becd2c89a42aaa0ef6a92ed26b0b5a7256b1da0c3b  READ_LEDGER.json.bak_20261114_004249_pre_static

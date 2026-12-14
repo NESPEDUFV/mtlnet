@@ -1,0 +1,17 @@
+florida · família jisa_fd_abl_A4q_sphere_vs_A3q__static (18adcea83d69e438)
+  pooled A3q 27.5303 · A4q_sphere 27.9263
+  cat A4q_sphere vs A3q: +0.2494 [-0.2880, +0.7735] 90% · p_NI=0.0002 · NON_INFERIOR · δ*=+0.2880
+      +0.2494 [-0.2880, +0.7735] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: non_inferior · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.2880 · inferior abaixo de -0.7735 · TOST a partir de 0.5307
+      eixo de execução (§10.2): ±1.9636 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.5307 contra projetado [0.05, 0.3] · MDE@80% 0.9040 · ganho do pareamento 0.9×
+      mínimo de usuários por classe: 1028
+        classe 0: +0.4133 pp (0.2837 → 0.2878, 6694 usuários)
+        classe 1: +0.3385 pp (0.2630 → 0.2664, 3202 usuários)
+        classe 2: +0.5765 pp (0.3088 → 0.3145, 8870 usuários)
+        classe 3: +1.0298 pp (0.1714 → 0.1817, 1028 usuários)
+        classe 4: -0.1507 pp (0.2062 → 0.2047, 3077 usuários)
+        classe 5: +0.8164 pp (0.5216 → 0.5298, 12439 usuários)
+        classe 6: -0.2524 pp (0.1724 → 0.1699, 1967 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

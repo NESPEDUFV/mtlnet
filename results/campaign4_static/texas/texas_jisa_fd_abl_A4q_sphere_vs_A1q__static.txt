@@ -1,0 +1,17 @@
+texas · família jisa_fd_abl_A4q_sphere_vs_A1q__static (3be2955eede3dd0d)
+  pooled A1q 24.9303 · A4q_sphere 28.2898
+  cat A4q_sphere vs A1q: +3.2352 [+2.7377, +3.7403] 90% · p_NI=0.0000 · SUPERIOR · δ*=-2.7377
+      +3.2352 [+2.7377, +3.7403] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -2.7377 · inferior abaixo de -3.7403 · TOST a partir de 0.5013
+      eixo de execução (§10.2): ±0.6117 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.5013 contra projetado [0.05, 0.3] · MDE@80% 0.8538 · ganho do pareamento 1.0×
+      mínimo de usuários por classe: 1607
+        classe 0: -1.5212 pp (0.3797 → 0.3645, 17942 usuários)
+        classe 1: +9.0900 pp (0.2897 → 0.3806, 9015 usuários)
+        classe 2: +1.0893 pp (0.2324 → 0.2432, 11308 usuários)
+        classe 3: +14.7465 pp (0.0352 → 0.1827, 1607 usuários)
+        classe 4: -4.7083 pp (0.2361 → 0.1890, 6214 usuários)
+        classe 5: +4.1278 pp (0.4696 → 0.5109, 20860 usuários)
+        classe 6: +0.6922 pp (0.1024 → 0.1093, 3107 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

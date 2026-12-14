@@ -1,0 +1,38 @@
+{
+  "estado": "california",
+  "execucoes": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      7,
+      7
+    ],
+    [
+      100,
+      100
+    ]
+  ],
+  "margem": 1.0,
+  "veredito": {
+    "cat": {
+      "desfecho": "incompleto",
+      "execucoes": 4,
+      "meia_largura": 1.2021360642122774,
+      "sd": 0.4373611987274875,
+      "sd_ucl": 0.7555852069216075
+    },
+    "reg": {
+      "desfecho": "para",
+      "execucoes": 4,
+      "meia_largura": 0.504625002646282,
+      "sd": 0.18359269190535393,
+      "sd_ucl": 0.31717473453568945
+    }
+  }
+}

@@ -1,0 +1,12 @@
+arizona · ensaio de jisa_fd_abl_A4q_siren_vs_A3q__static (02ff84cade2d29da)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_fd_abl_A4q_siren_vs_A3q__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:A4q_siren-vs-A3q
+  partições      4, uma por execução: 3a9a6946, ae6a670c, ba0e143f, ec53fa25
+  A3q            réplicas [0, 1, 7, 100] · 22058 linhas · identidades ['31595ffadb16', '57e835380488', 'a0c1c9c7095a', 'af11a980cfeb']
+  A4q_siren         réplicas [0, 1, 7, 100] · 22058 linhas · identidades ['0d0b3f95ab8e', '4de85b418ddb', '747709121c63', 'bc0471b77c38']
+  train_labels   {'A3q': 5, 'A4q_siren': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=4 execuções [(0, 0), (1, 1), (7, 7), (100, 100)]
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

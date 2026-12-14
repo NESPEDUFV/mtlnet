@@ -1,0 +1,9 @@
+DESCRIPTIVE, P=2, NOT CONFIRMATORY; the protocol reader refuses P=2; author's decision 2026-11-12.
+family jisa_fd_main_A4q_sphere_vs_B0b__static | state texas | pairs [0, 7] | no bootstrap, no interval, no verdict
+book: 4 fingerprints recorded under study 'jisa_fd_main_A4q_sphere_vs_B0b__static__descriptive_p2' (cli._record_reads)
+
+[cat] A4q_sphere - B0b  (pp; users shared by both pairs: 22925)
+  pair 0: B0b 26.5384 | A4q_sphere 28.5277 | paired delta +1.7761
+  pair 7: B0b 26.8572 | A4q_sphere 27.9523 | paired delta +0.9346
+  mean of the 2 paired deltas: +1.3554
+  arm values over both pairs: B0b 26.6995 | A4q_sphere 28.2483

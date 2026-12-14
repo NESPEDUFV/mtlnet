@@ -1,0 +1,12 @@
+california · ensaio de jisa_fe_ctrl_B4b_siren_vs_B0b__static (92b987f93f6a4cef)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_fe_ctrl_B4b_siren_vs_B0b__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:B4b_siren-vs-B0b
+  partições      4, uma por execução: 519bee40, 7ae7de5d, 84984070, ae979be1
+  B0b            réplicas [0, 1, 7, 100] · 120159 linhas · identidades ['017b2375994a', '1da6b6857fb6', '46a4d152b882', '9f3041158852']
+  B4b_siren         réplicas [0, 1, 7, 100] · 120159 linhas · identidades ['0b57fdc86471', '1df1c13a9a9d', '585930f2395d', '6095f09fd25a']
+  train_labels   {'B0b': 5, 'B4b_siren': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=4 execuções [(0, 0), (1, 1), (7, 7), (100, 100)]
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

@@ -1,0 +1,5 @@
+# Texas P=3 static read, group fe: run AFTER the Texas P=3 sequential read of these families is in the book. Order as box_tx_descriptive_read_p3.sh.
+texas jisa_fe_main_A4q_siren_vs_B4b_siren
+texas jisa_fe_main_A4q_sphere_vs_B4b_sphere
+texas jisa_fe_ctrl_B4b_siren_vs_B0b
+texas jisa_fe_ctrl_B4b_sphere_vs_B0b

@@ -1,0 +1,12 @@
+california · ensaio de jisa_fd_abl_A5_siren_vs_A4q_siren__static (957b195cb74193eb)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_fd_abl_A5_siren_vs_A4q_siren__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:A5_siren-vs-A4q_siren
+  partições      4, uma por execução: 519bee40, 7ae7de5d, 84984070, ae979be1
+  A4q_siren         réplicas [0, 1, 7, 100] · 120159 linhas · identidades ['098a632a32c2', '1bdecee11a69', '6ce4e1ec61b5', 'fa61428f5347']
+  A5_siren         réplicas [0, 1, 7, 100] · 120159 linhas · identidades ['05b3906dd55a', '4d6acc4c416f', 'a9fa2de4c17c', 'aa1a01d1c48f']
+  train_labels   {'A4q_siren': 5, 'A5_siren': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=4 execuções [(0, 0), (1, 1), (7, 7), (100, 100)]
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

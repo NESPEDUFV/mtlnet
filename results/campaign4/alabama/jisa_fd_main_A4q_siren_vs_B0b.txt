@@ -1,0 +1,38 @@
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (32e10e241d6a, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (42fc227e0430, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (911f7a3e3eff, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (c8e7b80d64f1, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (e2f539d345bd, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (f93ed0afdfae, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (370632172e1c, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (67a3f3b66690, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (84ceddf8693b, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (92b18a1e4608, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (beecc20db130, alabama) em 2026-10-31 — o teste externo deste par está gasto
+07:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (f724d8156ff9, alabama) em 2026-10-31 — o teste externo deste par está gasto
+alabama · família jisa_fd_main_A4q_siren_vs_B0b (025969ef3b587ef2)
+  pooled B0b 24.4960 · A4q_siren 22.5233
+  cat A4q_siren vs B0b: -1.9716 [-2.7766, -1.0266] 90% · p_NI=0.9540 · INFERIOR · δ*=+2.7766
+      -1.9716 [-2.7766, -1.0266] (90%) vs margin ±1.0: INFERIOR (interval below −1.0)
+      sensibilidade: δ=0.5: inferior · δ=1.0: inferior
+      δ crítico: não-inferior acima de +2.7766 · inferior abaixo de +1.0266 · TOST a partir de 0.8750
+      eixo de execução (§10.2): ±0.4499 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.8750 contra projetado [0.05, 0.3] · MDE@80% 1.4903 · ganho do pareamento 0.6×
+      mínimo de usuários por classe: 476
+        classe 0: -4.3528 pp (0.3148 → 0.2713, 1019 usuários)
+        classe 1: +0.6777 pp (0.1101 → 0.1169, 941 usuários)
+        classe 2: -6.2160 pp (0.4611 → 0.3990, 1499 usuários)
+        classe 3: +1.6057 pp (0.1349 → 0.1510, 476 usuários)
+        classe 4: -0.3657 pp (0.1188 → 0.1151, 882 usuários)
+        classe 5: -2.3553 pp (0.3378 → 0.3142, 1213 usuários)
+        classe 6: -2.8022 pp (0.2373 → 0.2092, 1217 usuários)
+  pooled B0b 36.0230 · A4q_siren 62.5947
+  reg A4q_siren vs B0b: +26.5717 [+25.3444, +28.0037] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-25.3444
+      +26.5717 [+25.3444, +28.0037] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0) · TOST NÃO reivindicável: meia-largura 1.3296 ≥ δ
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -25.3444 · inferior abaixo de -28.0037 · TOST a partir de 1.3296
+      eixo de execução (§10.2): ±0.6700 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 1.3296 contra projetado [0.05, 0.3] · MDE@80% 2.2647 · ganho do pareamento 0.4×
+      B0b: ood_fraction 0.0181 · ood_hit_rate 0.0058 · full 0.3601 · indist 0.3668
+      A4q_siren: ood_fraction 0.0181 · ood_hit_rate 0.0638 · full 0.6248 · indist 0.6363
+  CO-PRIMÁRIA: NOT_HELD — cat inferior

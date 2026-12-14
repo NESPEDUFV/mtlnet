@@ -1,0 +1,17 @@
+arizona · família jisa_ff_main_A4qb_siren_vs_B4b_siren__static (f47cce13b8e116ae)
+  pooled B4b_siren 28.7838 · A4qb_siren 28.1531
+  cat A4qb_siren vs B4b_siren: -0.4540 [-1.1718, +0.2106] 90% · p_NI=0.1093 · INCONCLUSIVE · δ*=+1.1718
+      -0.4540 [-1.1718, +0.2106] (90%) vs margin ±1.0: INCONCLUSIVE — neither non-inferior nor shown worse
+      sensibilidade: δ=0.5: inconclusive · δ=1.0: inconclusive
+      δ crítico: não-inferior acima de +1.1718 · inferior abaixo de -0.2106 · TOST a partir de 0.6912
+      eixo de execução (§10.2): ±0.5988 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.6912 contra projetado [0.05, 0.3] · MDE@80% 1.1773 · ganho do pareamento 0.7×
+      mínimo de usuários por classe: 543
+        classe 0: +1.5917 pp (0.2974 → 0.3133, 2305 usuários)
+        classe 1: +1.1703 pp (0.1459 → 0.1576, 1043 usuários)
+        classe 2: -2.3501 pp (0.3662 → 0.3427, 4062 usuários)
+        classe 3: -4.2828 pp (0.2525 → 0.2097, 543 usuários)
+        classe 4: -1.0575 pp (0.2523 → 0.2417, 1166 usuários)
+        classe 5: +1.3070 pp (0.4949 → 0.5079, 4596 usuários)
+        classe 6: -0.7931 pp (0.2057 → 0.1978, 1046 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

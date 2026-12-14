@@ -1,0 +1,17 @@
+alabama · família jisa_fd_abl_A4q_siren_vs_A2q_siren__static (9ee0b858e4d5f7ce)
+  pooled A2q_siren 22.2771 · A4q_siren 24.9918
+  cat A4q_siren vs A2q_siren: +2.8000 [+1.9041, +3.8366] 90% · p_NI=0.0000 · SUPERIOR · δ*=-1.9041
+      +2.8000 [+1.9041, +3.8366] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -1.9041 · inferior abaixo de -3.8366 · TOST a partir de 0.9663
+      eixo de execução (§10.2): ±1.1393 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.9663 contra projetado [0.05, 0.3] · MDE@80% 1.6458 · ganho do pareamento 0.5×
+      mínimo de usuários por classe: 269
+        classe 0: +1.1837 pp (0.3344 → 0.3463, 2326 usuários)
+        classe 1: -2.2048 pp (0.1395 → 0.1175, 923 usuários)
+        classe 2: -0.1175 pp (0.3604 → 0.3592, 3466 usuários)
+        classe 3: +16.0354 pp (0.0172 → 0.1776, 269 usuários)
+        classe 4: -0.7915 pp (0.1578 → 0.1498, 941 usuários)
+        classe 5: +5.6573 pp (0.4030 → 0.4596, 3497 usuários)
+        classe 6: -0.7596 pp (0.1471 → 0.1395, 722 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

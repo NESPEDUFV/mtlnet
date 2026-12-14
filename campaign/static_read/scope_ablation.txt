@@ -1,0 +1,35 @@
+# Static read, ablation pass (jisa 2026-11-14 ~00:30 UTC: GO at low priority, never beside another compare). jisa_fd_abl_*
+# families with a sealed sequential read in the book (Texas: none). Order as g4_c4_read.sh: per state, A4q_<loc> vs A1q,
+# vs A2q_<loc>, vs A3q (siren, then sphere), then A5_<loc> vs A4q_<loc> (siren, then sphere). California has no A1q family.
+# The two Florida Sphere2Vec-M families whose sequential read was reopened (dry-run refused rc=1, then read rc=0 on
+# 2026-11-12; book 12 = 2 x ladder P 6) are INCLUDED on jisa's answer (2026-11-14): same runs as their complete sealed read.
+alabama jisa_fd_abl_A4q_siren_vs_A1q
+alabama jisa_fd_abl_A4q_siren_vs_A2q_siren
+alabama jisa_fd_abl_A4q_siren_vs_A3q
+alabama jisa_fd_abl_A4q_sphere_vs_A1q
+alabama jisa_fd_abl_A4q_sphere_vs_A2q_sphere
+alabama jisa_fd_abl_A4q_sphere_vs_A3q
+alabama jisa_fd_abl_A5_siren_vs_A4q_siren
+alabama jisa_fd_abl_A5_sphere_vs_A4q_sphere
+arizona jisa_fd_abl_A4q_siren_vs_A1q
+arizona jisa_fd_abl_A4q_siren_vs_A2q_siren
+arizona jisa_fd_abl_A4q_siren_vs_A3q
+arizona jisa_fd_abl_A5_siren_vs_A4q_siren
+istanbul jisa_fd_abl_A4q_siren_vs_A1q
+istanbul jisa_fd_abl_A4q_siren_vs_A2q_siren
+istanbul jisa_fd_abl_A4q_siren_vs_A3q
+istanbul jisa_fd_abl_A5_siren_vs_A4q_siren
+florida jisa_fd_abl_A4q_siren_vs_A1q
+florida jisa_fd_abl_A4q_siren_vs_A2q_siren
+florida jisa_fd_abl_A4q_siren_vs_A3q
+florida jisa_fd_abl_A4q_sphere_vs_A1q
+florida jisa_fd_abl_A4q_sphere_vs_A2q_sphere
+florida jisa_fd_abl_A4q_sphere_vs_A3q
+florida jisa_fd_abl_A5_siren_vs_A4q_siren
+florida jisa_fd_abl_A5_sphere_vs_A4q_sphere
+california jisa_fd_abl_A4q_siren_vs_A2q_siren
+california jisa_fd_abl_A4q_siren_vs_A3q
+california jisa_fd_abl_A4q_sphere_vs_A2q_sphere
+california jisa_fd_abl_A4q_sphere_vs_A3q
+california jisa_fd_abl_A5_siren_vs_A4q_siren
+california jisa_fd_abl_A5_sphere_vs_A4q_sphere

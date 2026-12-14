@@ -1,0 +1,17 @@
+florida · família jisa_ff_main_A4qb_siren_vs_B4b_siren__static (f47cce13b8e116ae)
+  pooled B4b_siren 29.4596 · A4qb_siren 29.6796
+  cat A4qb_siren vs B4b_siren: +0.0826 [-0.4239, +0.5827] 90% · p_NI=0.0001 · NON_INFERIOR · δ*=+0.4239
+      +0.0826 [-0.4239, +0.5827] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: non_inferior · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.4239 · inferior abaixo de -0.5827 · TOST a partir de 0.5033
+      eixo de execução (§10.2): ±0.1306 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.5033 contra projetado [0.05, 0.3] · MDE@80% 0.8572 · ganho do pareamento 1.0×
+      mínimo de usuários por classe: 1259
+        classe 0: -0.7042 pp (0.3360 → 0.3290, 5915 usuários)
+        classe 1: +0.9175 pp (0.2616 → 0.2707, 3236 usuários)
+        classe 2: -1.4809 pp (0.3559 → 0.3411, 9302 usuários)
+        classe 3: +0.1627 pp (0.1365 → 0.1381, 1259 usuários)
+        classe 4: +1.2073 pp (0.2606 → 0.2727, 3220 usuários)
+        classe 5: +1.2956 pp (0.4897 → 0.5027, 10834 usuários)
+        classe 6: +0.1417 pp (0.2219 → 0.2233, 2398 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

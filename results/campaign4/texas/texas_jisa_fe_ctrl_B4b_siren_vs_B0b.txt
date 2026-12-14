@@ -1,0 +1,38 @@
+07:54:14 WARNING mtlcheck.eval.ledger: (3a5c67ff963d, texas) já foi lido em 2026-11-12 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b__descriptive_p2. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+07:54:14 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (3a5c67ff963d, texas) em 2026-11-15 — o teste externo deste par está gasto
+07:54:14 WARNING mtlcheck.eval.ledger: (7517ffc490ce, texas) já foi lido em 2026-11-15 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b__descriptive_p3. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+07:54:14 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (7517ffc490ce, texas) em 2026-11-15 — o teste externo deste par está gasto
+07:54:14 WARNING mtlcheck.eval.ledger: (eebea5f43d0e, texas) já foi lido em 2026-11-12 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b__descriptive_p2. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+07:54:14 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (eebea5f43d0e, texas) em 2026-11-15 — o teste externo deste par está gasto
+07:54:14 WARNING mtlcheck.eval.ledger: (0d76d06b4db1, texas) já foi lido em 2026-11-15 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren__descriptive_p3. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+07:54:14 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0d76d06b4db1, texas) em 2026-11-15 — o teste externo deste par está gasto
+07:54:14 WARNING mtlcheck.eval.ledger: (80e7c8a5be2b, texas) já foi lido em 2026-11-14 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren__descriptive_p2. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+07:54:14 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (80e7c8a5be2b, texas) em 2026-11-15 — o teste externo deste par está gasto
+07:54:14 WARNING mtlcheck.eval.ledger: (f7f19c3fdf6d, texas) já foi lido em 2026-11-14 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren__descriptive_p2. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+07:54:14 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (f7f19c3fdf6d, texas) em 2026-11-15 — o teste externo deste par está gasto
+texas · família jisa_fe_ctrl_B4b_siren_vs_B0b (ac19468f240a6f24)
+  pooled B0b 29.5935 · B4b_siren 31.8110
+  cat B4b_siren vs B0b: +2.2072 [+2.0789, +2.3352] 90% · p_NI=0.0000 · SUPERIOR · δ*=-2.0789
+      +2.2072 [+2.0789, +2.3352] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -2.0789 · inferior abaixo de -2.3352 · TOST a partir de 0.1282
+      eixo de execução (§10.2): ±0.1988 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.1282 contra projetado [0.05, 0.3] · MDE@80% 0.2183 · ganho do pareamento 3.9×
+      mínimo de usuários por classe: 9407
+        classe 0: +3.0041 pp (0.2789 → 0.3089, 14436 usuários)
+        classe 1: +1.9047 pp (0.3155 → 0.3346, 16131 usuários)
+        classe 2: +0.4657 pp (0.4399 → 0.4445, 25147 usuários)
+        classe 3: +3.8338 pp (0.1627 → 0.2010, 11673 usuários)
+        classe 4: +2.5197 pp (0.1859 → 0.2111, 9407 usuários)
+        classe 5: +1.7580 pp (0.3859 → 0.4035, 16830 usuários)
+        classe 6: +2.0364 pp (0.3027 → 0.3231, 16177 usuários)
+  pooled B0b 38.8065 · B4b_siren 62.0399
+  reg B4b_siren vs B0b: +23.2334 [+22.5606, +24.1145] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-22.5606
+      +23.2334 [+22.5606, +24.1145] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -22.5606 · inferior abaixo de -24.1145 · TOST a partir de 0.7769
+      eixo de execução (§10.2): ±0.2566 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.7769 contra projetado [0.05, 0.3] · MDE@80% 1.3233 · ganho do pareamento 0.6×
+      B0b: ood_fraction 0.0020 · ood_hit_rate 0.0033 · full 0.3881 · indist 0.3888
+      B4b_siren: ood_fraction 0.0020 · ood_hit_rate 0.0091 · full 0.6204 · indist 0.6216
+  CO-PRIMÁRIA: HELD — reg superior ∧ cat superior, ambos a α cheio

@@ -1,0 +1,17 @@
+alabama · família jisa_ff_asym_A4qb_siren_vs_A4q_siren__static (671d6b3555c0a62f)
+  pooled A4q_siren 24.9918 · A4qb_siren 25.5897
+  cat A4qb_siren vs A4q_siren: +0.5954 [-0.4542, +1.6013] 90% · p_NI=0.0072 · NON_INFERIOR · δ*=+0.4542
+      +0.5954 [-0.4542, +1.6013] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 · TOST NÃO reivindicável: meia-largura 1.0278 ≥ δ
+      sensibilidade: δ=0.5: non_inferior · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.4542 · inferior abaixo de -1.6013 · TOST a partir de 1.0278
+      eixo de execução (§10.2): ±0.6732 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 1.0278 contra projetado [0.05, 0.3] · MDE@80% 1.7505 · ganho do pareamento 0.5×
+      mínimo de usuários por classe: 273
+        classe 0: +1.0347 pp (0.3463 → 0.3566, 2326 usuários)
+        classe 1: +6.2552 pp (0.1175 → 0.1800, 977 usuários)
+        classe 2: -0.5336 pp (0.3592 → 0.3538, 3231 usuários)
+        classe 3: -7.2430 pp (0.1776 → 0.1051, 273 usuários)
+        classe 4: +3.7018 pp (0.1498 → 0.1869, 971 usuários)
+        classe 5: -1.4282 pp (0.4596 → 0.4453, 3453 usuários)
+        classe 6: +2.3982 pp (0.1395 → 0.1635, 722 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

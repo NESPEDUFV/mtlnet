@@ -1,0 +1,17 @@
+texas · família jisa_fe_ctrl_B4b_sphere_vs_B0b__static (0b75aa872d16a8b6)
+  pooled B0b 26.6988 · B4b_sphere 29.8382
+  cat B4b_sphere vs B0b: +3.0380 [+2.6060, +3.4938] 90% · p_NI=0.0000 · SUPERIOR · δ*=-2.6060
+      +3.0380 [+2.6060, +3.4938] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -2.6060 · inferior abaixo de -3.4938 · TOST a partir de 0.4439
+      eixo de execução (§10.2): ±0.4113 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.4439 contra projetado [0.05, 0.3] · MDE@80% 0.7561 · ganho do pareamento 1.1×
+      mínimo de usuários por classe: 1567
+        classe 0: +1.0101 pp (0.3774 → 0.3875, 14033 usuários)
+        classe 1: +6.4480 pp (0.3203 → 0.3848, 8050 usuários)
+        classe 2: -0.1463 pp (0.2846 → 0.2832, 11418 usuários)
+        classe 3: +9.4407 pp (0.0596 → 0.1540, 1567 usuários)
+        classe 4: -2.3831 pp (0.2656 → 0.2417, 5572 usuários)
+        classe 5: +6.3659 pp (0.4427 → 0.5064, 16371 usuários)
+        classe 6: +1.2403 pp (0.1187 → 0.1311, 3565 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

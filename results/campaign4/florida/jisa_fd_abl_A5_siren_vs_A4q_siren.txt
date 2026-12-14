@@ -1,0 +1,38 @@
+18:53:58 WARNING mtlcheck.eval.ledger: (098f68f28614, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+18:53:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (098f68f28614, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:53:58 WARNING mtlcheck.eval.ledger: (3e62f1778c3a, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+18:53:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (3e62f1778c3a, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:53:58 WARNING mtlcheck.eval.ledger: (9536a7e96cab, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+18:53:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (9536a7e96cab, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:53:58 WARNING mtlcheck.eval.ledger: (df9a9324f8de, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+18:53:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (df9a9324f8de, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:53:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (c2fd70b9e881, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:53:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (d988cc17ff07, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:53:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (dc42ab8edda9, florida) em 2026-11-02 — o teste externo deste par está gasto
+18:53:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (f1f315553956, florida) em 2026-11-02 — o teste externo deste par está gasto
+florida · família jisa_fd_abl_A5_siren_vs_A4q_siren (00d153246e74e9bc)
+  pooled A4q_siren 31.6903 · A5_siren 31.0211
+  cat A5_siren vs A4q_siren: -0.6762 [-0.8263, -0.5277] 90% · p_NI=0.0005 · NON_INFERIOR · δ*=+0.8263
+      -0.6762 [-0.8263, -0.5277] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: inferior · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.8263 · inferior abaixo de +0.5277 · TOST a partir de 0.1493
+      eixo de execução (§10.2): ±0.5272 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.1493 contra projetado [0.05, 0.3] · MDE@80% 0.2542 · ganho do pareamento 3.3×
+      mínimo de usuários por classe: 3899
+        classe 0: -0.2617 pp (0.2492 → 0.2466, 4856 usuários)
+        classe 1: -0.9944 pp (0.2567 → 0.2467, 6035 usuários)
+        classe 2: -0.4331 pp (0.3670 → 0.3626, 10740 usuários)
+        classe 3: -1.5058 pp (0.1652 → 0.1501, 3899 usuários)
+        classe 4: -0.6294 pp (0.1251 → 0.1189, 4778 usuários)
+        classe 5: -0.4954 pp (0.3978 → 0.3928, 7279 usuários)
+        classe 6: -0.3647 pp (0.6573 → 0.6537, 12312 usuários)
+  pooled A4q_siren 72.6831 · A5_siren 72.2425
+  reg A5_siren vs A4q_siren: -0.4406 [-0.5157, -0.3708] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · NON_INFERIOR · δ*=+0.5157
+      -0.4406 [-0.5157, -0.3708] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: inconclusive · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.5157 · inferior abaixo de +0.3708 · TOST a partir de 0.0725
+      eixo de execução (§10.2): ±0.2406 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.0725 contra projetado [0.05, 0.3] · MDE@80% 0.1234 · ganho do pareamento 6.9×
+      A4q_siren: ood_fraction 0.0068 · ood_hit_rate 0.0412 · full 0.7266 · indist 0.7315
+      A5_siren: ood_fraction 0.0068 · ood_hit_rate 0.0382 · full 0.7222 · indist 0.7271
+  CO-PRIMÁRIA: HELD — reg non_inferior ∧ cat non_inferior, ambos a α cheio

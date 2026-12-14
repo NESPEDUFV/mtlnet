@@ -1,0 +1,13 @@
+2026-11-02 15:43:17 jisa_fd_abl_A4q_sphere_vs_A2q_sphere.SKIPPED.ladder_florida.json 588 bytes
+2026-11-02 15:43:18 jisa_fd_abl_A4q_sphere_vs_A2q_sphere.SKIPPED.dryrun.txt 164 bytes
+2026-11-02 15:43:19 jisa_fd_abl_A5_sphere_vs_A4q_sphere.SKIPPED.ladder_florida.json 591 bytes
+2026-11-02 15:43:20 jisa_fd_abl_A5_sphere_vs_A4q_sphere.SKIPPED.dryrun.txt 164 bytes
+2026-11-02 15:47:23 jisa_fd_main_A4q_siren_vs_B0b.txt 3859 bytes sha256 f0b4bd1b7242b81abee403e0a18545d2b7a905219158ee0adc227acd976a319d
+2026-11-02 15:49:24 jisa_fd_main_A4q_sphere_vs_B0b.txt 5413 bytes sha256 b3f1809840c467f62b81ecdf34ccc3398997a864a569155173830bf7a836ff9f
+2026-11-02 15:51:26 jisa_fd_abl_A4q_siren_vs_A1q.txt 3803 bytes sha256 07b43441ddf0a7de867b0c446d27b963f3955f9533e43d318058510cd1edabfb
+2026-11-02 15:53:28 jisa_fd_abl_A4q_siren_vs_A2q_siren.txt 3811 bytes sha256 3d8d360d3c9dd678f016ef98c864b54384faa0435b56137137d7bf5e41b9fbcb
+2026-11-02 15:55:30 jisa_fd_abl_A4q_siren_vs_A3q.txt 4339 bytes sha256 5b04a4b5189c635098de571779e9c7078a984ec2fd9ef8a756f7002ba62f1a2c
+2026-11-02 15:55:30 end: G4C4 FL READS DONE (read: main_A4q_siren_vs_B0b main_A4q_sphere_vs_B0b abl_A4q_s
+2026-11-02 15:57:13 jisa_fd_abl_A4q_sphere_vs_A3q.txt 4583 bytes sha256 051d610b7bc83eade3c4cd7d66d9c14a27fb798e672ca8dc3a14e3ccc9cf9a11
+2026-11-02 15:57:16 jisa_fd_abl_A5_siren_vs_A4q_siren.txt 4365 bytes sha256 c1d454a83e53a0179c914cb9f7e0df0c25d378d917e1444257302e555326b5ec
+2026-11-02 15:57:16 end: G4C4 FL READS DONE (read: main_A4q_siren_vs_B0b main_A4q_sphere_vs_B0b abl_A4q_s

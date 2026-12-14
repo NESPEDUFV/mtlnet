@@ -1,0 +1,17 @@
+california · família jisa_fd_abl_A4q_sphere_vs_A3q__static (18adcea83d69e438)
+  pooled A3q 26.4220 · A4q_sphere 26.3007
+  cat A4q_sphere vs A3q: -0.2701 [-0.5973, +0.0663] 90% · p_NI=0.0003 · NON_INFERIOR · δ*=+0.5973
+      -0.2701 [-0.5973, +0.0663] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: inconclusive · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.5973 · inferior abaixo de -0.0663 · TOST a partir de 0.3318
+      eixo de execução (§10.2): ±0.2910 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.3318 contra projetado [0.05, 0.3] · MDE@80% 0.5651 · ganho do pareamento 1.5×
+      mínimo de usuários por classe: 1872
+        classe 0: +0.5016 pp (0.2853 → 0.2903, 16074 usuários)
+        classe 1: +0.8142 pp (0.2394 → 0.2476, 8486 usuários)
+        classe 2: -0.8942 pp (0.3331 → 0.3241, 21887 usuários)
+        classe 3: -1.1990 pp (0.1269 → 0.1149, 1872 usuários)
+        classe 4: +0.2690 pp (0.2277 → 0.2304, 6253 usuários)
+        classe 5: +0.4939 pp (0.5212 → 0.5262, 29147 usuários)
+        classe 6: -0.8343 pp (0.1159 → 0.1076, 3166 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

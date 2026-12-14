@@ -1,0 +1,38 @@
+12:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (84f656fb0674, california) em 2026-11-12 — o teste externo deste par está gasto
+12:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (85de849dd400, california) em 2026-11-12 — o teste externo deste par está gasto
+12:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (c59e37a1f605, california) em 2026-11-12 — o teste externo deste par está gasto
+12:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (d9e81aad12a4, california) em 2026-11-12 — o teste externo deste par está gasto
+12:50:37 WARNING mtlcheck.eval.ledger: (38aa453f2a9b, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+12:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (38aa453f2a9b, california) em 2026-11-12 — o teste externo deste par está gasto
+12:50:37 WARNING mtlcheck.eval.ledger: (4c8d0eeed57f, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+12:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (4c8d0eeed57f, california) em 2026-11-12 — o teste externo deste par está gasto
+12:50:37 WARNING mtlcheck.eval.ledger: (541927072a8e, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+12:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (541927072a8e, california) em 2026-11-12 — o teste externo deste par está gasto
+12:50:37 WARNING mtlcheck.eval.ledger: (9165d9aa5381, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+12:50:37 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (9165d9aa5381, california) em 2026-11-12 — o teste externo deste par está gasto
+california · família jisa_fd_abl_A4q_sphere_vs_A2q_sphere (89b9336cb2aba7d4)
+  pooled A2q_sphere 29.7138 · A4q_sphere 29.5884
+  cat A4q_sphere vs A2q_sphere: -0.1303 [-0.2268, -0.0363] 90% · p_NI=0.0000 · NON_INFERIOR · δ*=+0.2268
+      -0.1303 [-0.2268, -0.0363] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: non_inferior · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.2268 · inferior abaixo de +0.0363 · TOST a partir de 0.0953
+      eixo de execução (§10.2): ±0.3904 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.0953 contra projetado [0.05, 0.3] · MDE@80% 0.1623 · ganho do pareamento 5.2×
+      mínimo de usuários por classe: 8461
+        classe 0: +0.4403 pp (0.2701 → 0.2745, 12402 usuários)
+        classe 1: -0.8250 pp (0.1752 → 0.1670, 12471 usuários)
+        classe 2: +0.1365 pp (0.4609 → 0.4623, 23770 usuários)
+        classe 3: -0.4069 pp (0.0975 → 0.0934, 8461 usuários)
+        classe 4: -1.1695 pp (0.2201 → 0.2084, 11309 usuários)
+        classe 5: +0.2908 pp (0.3673 → 0.3702, 15344 usuários)
+        classe 6: +0.6555 pp (0.4889 → 0.4954, 20671 usuários)
+  pooled A2q_sphere 59.9828 · A4q_sphere 60.0407
+  reg A4q_sphere vs A2q_sphere: +0.0579 [+0.0137, +0.1026] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · NON_INFERIOR · δ*=-0.0137
+      +0.0579 [+0.0137, +0.1026] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.0137 · inferior abaixo de -0.1026 · TOST a partir de 0.0445
+      eixo de execução (§10.2): ±0.0581 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.0445 contra projetado [0.05, 0.3] · MDE@80% 0.0757 · ganho do pareamento 11.2×
+      A2q_sphere: ood_fraction 0.0040 · ood_hit_rate 0.0115 · full 0.5998 · indist 0.6022
+      A4q_sphere: ood_fraction 0.0040 · ood_hit_rate 0.0143 · full 0.6003 · indist 0.6028
+  CO-PRIMÁRIA: HELD — reg superior ∧ cat non_inferior, ambos a α cheio

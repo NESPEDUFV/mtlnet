@@ -1,0 +1,50 @@
+00:33:31 WARNING mtlcheck.eval.ledger: (370632172e1c, alabama) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (370632172e1c, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (67a3f3b66690, alabama) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (67a3f3b66690, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (84ceddf8693b, alabama) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (84ceddf8693b, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (92b18a1e4608, alabama) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (92b18a1e4608, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (beecc20db130, alabama) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (beecc20db130, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (f724d8156ff9, alabama) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (f724d8156ff9, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (11604951d654, alabama) já foi lido em 2026-11-03 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (11604951d654, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (2cb6e95977e3, alabama) já foi lido em 2026-11-03 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (2cb6e95977e3, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (62eba5344fa2, alabama) já foi lido em 2026-11-03 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (62eba5344fa2, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (731874cd62b0, alabama) já foi lido em 2026-11-03 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (731874cd62b0, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (bf42b56c694a, alabama) já foi lido em 2026-11-03 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (bf42b56c694a, alabama) em 2026-11-03 — o teste externo deste par está gasto
+00:33:31 WARNING mtlcheck.eval.ledger: (e63de3cc2089, alabama) já foi lido em 2026-11-03 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar alabama tem de declarar que é segunda olhada nos mesmos usuários.
+00:33:31 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (e63de3cc2089, alabama) em 2026-11-03 — o teste externo deste par está gasto
+alabama · família jisa_fe_ctrl_B4b_siren_vs_B0b (ac19468f240a6f24)
+  pooled B0b 24.4960 · B4b_siren 24.2489
+  cat B4b_siren vs B0b: -0.2887 [-0.9259, +0.4105] 90% · p_NI=0.0320 · NON_INFERIOR · δ*=+0.9259
+      -0.2887 [-0.9259, +0.4105] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: inconclusive · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.9259 · inferior abaixo de -0.4105 · TOST a partir de 0.6682
+      eixo de execução (§10.2): ±0.6587 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.6682 contra projetado [0.05, 0.3] · MDE@80% 1.1381 · ganho do pareamento 0.7×
+      mínimo de usuários por classe: 400
+        classe 0: -1.2934 pp (0.3148 → 0.3019, 975 usuários)
+        classe 1: +1.4892 pp (0.1101 → 0.1250, 805 usuários)
+        classe 2: -2.4061 pp (0.4611 → 0.4371, 1499 usuários)
+        classe 3: +2.2237 pp (0.1349 → 0.1571, 400 usuários)
+        classe 4: +1.3715 pp (0.1188 → 0.1325, 795 usuários)
+        classe 5: -1.2022 pp (0.3378 → 0.3257, 1182 usuários)
+        classe 6: -1.9122 pp (0.2373 → 0.2181, 1142 usuários)
+  pooled B0b 36.0230 · B4b_siren 61.7187
+  reg B4b_siren vs B0b: +25.6957 [+24.5775, +27.0852] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-24.5775
+      +25.6957 [+24.5775, +27.0852] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0) · TOST NÃO reivindicável: meia-largura 1.2539 ≥ δ
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -24.5775 · inferior abaixo de -27.0852 · TOST a partir de 1.2539
+      eixo de execução (§10.2): ±0.8509 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 1.2539 contra projetado [0.05, 0.3] · MDE@80% 2.1356 · ganho do pareamento 0.4×
+      B0b: ood_fraction 0.0181 · ood_hit_rate 0.0058 · full 0.3601 · indist 0.3668
+      B4b_siren: ood_fraction 0.0181 · ood_hit_rate 0.0522 · full 0.6162 · indist 0.6276
+  CO-PRIMÁRIA: HELD — reg superior ∧ cat non_inferior, ambos a α cheio

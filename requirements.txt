@@ -1,0 +1,50 @@
+# Python 3.12 (the GPU environment recorded on 2026-10-09 ran Python 3.12.3; the Apple Silicon
+# environment ran Python 3.12.11 with the same versions below, except pyarrow 22.0.0 and a CPU/MPS torch build).
+#
+# Every version below is copied from the `pip freeze` of the GPU environment taken on 2026-10-09, at the
+# start of the experimental campaign, and repeated unchanged in the campaign's cloud recipe of 2026-10-28.
+# The list holds only the packages that the code in this branch imports (plus the solver and the GIS
+# libraries those packages need at run time). Versions marked UNKNOWN were not recorded.
+#
+# PyTorch with CUDA 12.8 (the recorded build was 2.11.0+cu128):
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+#   pip install torch_scatter==2.1.2 torch_sparse==0.6.18 torch_cluster==1.6.3 \
+#       -f https://data.pyg.org/whl/torch-2.11.0+cu128.html
+#   pip install -r requirements.txt
+torch==2.11.0
+torchvision==0.26.0
+torch-geometric==2.7.0
+torch_scatter==2.1.2
+torch_sparse==0.6.18
+torch_cluster==1.6.3          # Node2Vec random walks of the HGI co-visitation attributes
+torchmetrics==1.9.0
+pytorch-warmup==0.2.0         # HGI learning-rate warm-up
+
+numpy==2.0.2
+scipy==1.16.3
+scikit-learn==1.8.0
+pandas==2.2.3
+pyarrow==24.0.0
+networkx==3.2.1
+
+geopandas==1.0.1
+shapely==2.1.2
+pyproj==3.7.2
+pyogrio==0.12.1
+
+# Loss registry: the Nash-MTL loss imports cvxpy at module load, and it solves with ECOS.
+# The article's runs use the equal-weight loss, but the registry imports every loss.
+cvxpy==1.6.4
+ecos==2.0.14
+
+matplotlib==3.9.4
+tqdm==4.67.1
+psutil==7.0.0
+
+# Optional, imported only inside guarded code paths:
+#   nvidia-ml-py==13.590.48   (GPU utilisation in the run profiler, --profile)
+#   fvcore==0.1.5.post20221221, ptflops (UNKNOWN), tensorflow (UNKNOWN; not installed in the recorded
+#   environment)   (FLOP counting in src/utils/profiler.py)
+#   datasets (UNKNOWN; mtlcheck/src/mtlcheck/data_fetch.py, not used by the comparisons of this article)
+# The statistical reader (mtlcheck/) declares its own ranges in mtlcheck/pyproject.toml; the article's
+# comparisons were read with it in the environment pinned above.

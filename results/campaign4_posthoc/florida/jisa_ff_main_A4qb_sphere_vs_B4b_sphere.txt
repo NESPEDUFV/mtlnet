@@ -1,0 +1,44 @@
+21:37:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0b477a17fb37, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (1da57187b6bc, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (95a32a5fd34a, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (a216c2fb908d, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (ab6b27017be9, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (b316b3359bda, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:30 WARNING mtlcheck.eval.ledger: (0f10ddca01b5, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_ctrl_B4b_sphere_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+21:37:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0f10ddca01b5, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:30 WARNING mtlcheck.eval.ledger: (2ffc02584ff6, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_main_A4q_sphere_vs_B4b_sphere. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+21:37:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (2ffc02584ff6, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:30 WARNING mtlcheck.eval.ledger: (774d3b1773b2, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_main_A4q_sphere_vs_B4b_sphere. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+21:37:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (774d3b1773b2, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:30 WARNING mtlcheck.eval.ledger: (9602c63f2a88, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_ctrl_B4b_sphere_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+21:37:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (9602c63f2a88, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:30 WARNING mtlcheck.eval.ledger: (d1c0cbca8472, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_main_A4q_sphere_vs_B4b_sphere. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+21:37:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (d1c0cbca8472, florida) em 2026-11-08 — o teste externo deste par está gasto
+21:37:30 WARNING mtlcheck.eval.ledger: (fcb087628c91, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_main_A4q_sphere_vs_B4b_sphere. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+21:37:30 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (fcb087628c91, florida) em 2026-11-08 — o teste externo deste par está gasto
+florida · família jisa_ff_main_A4qb_sphere_vs_B4b_sphere (3737857f4bb69fb2)
+  pooled B4b_sphere 33.5147 · A4qb_sphere 34.4124
+  cat A4qb_sphere vs B4b_sphere: +0.8830 [+0.7353, +1.0394] 90% · p_NI=0.0000 · SUPERIOR · δ*=-0.7353
+      +0.8830 [+0.7353, +1.0394] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.7353 · inferior abaixo de -1.0394 · TOST a partir de 0.1521
+      eixo de execução (§10.2): ±0.2983 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.1521 contra projetado [0.05, 0.3] · MDE@80% 0.2590 · ganho do pareamento 3.3×
+      mínimo de usuários por classe: 3696
+        classe 0: -0.3109 pp (0.2998 → 0.2967, 4467 usuários)
+        classe 1: +1.6307 pp (0.2525 → 0.2688, 5884 usuários)
+        classe 2: +0.3414 pp (0.3883 → 0.3917, 10657 usuários)
+        classe 3: +2.1555 pp (0.1635 → 0.1850, 3696 usuários)
+        classe 4: +1.0842 pp (0.1612 → 0.1721, 4593 usuários)
+        classe 5: +0.6900 pp (0.4225 → 0.4294, 7065 usuários)
+        classe 6: +0.6928 pp (0.6582 → 0.6651, 12232 usuários)
+  pooled B4b_sphere 63.1161 · A4qb_sphere 71.6664
+  reg A4qb_sphere vs B4b_sphere: +8.5503 [+8.1141, +9.0730] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-8.1141
+      +8.5503 [+8.1141, +9.0730] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -8.1141 · inferior abaixo de -9.0730 · TOST a partir de 0.4795
+      eixo de execução (§10.2): ±0.5096 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.4795 contra projetado [0.05, 0.3] · MDE@80% 0.8166 · ganho do pareamento 1.0×
+      B4b_sphere: ood_fraction 0.0066 · ood_hit_rate 0.0177 · full 0.6310 · indist 0.6352
+      A4qb_sphere: ood_fraction 0.0066 · ood_hit_rate 0.0303 · full 0.7165 · indist 0.7212
+  CO-PRIMÁRIA: HELD — reg superior ∧ cat superior, ambos a α cheio

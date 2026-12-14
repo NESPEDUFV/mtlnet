@@ -1,0 +1,11 @@
+# Texas ablation lines of the static read (jisa 2026-11-14 ~09:15 UTC: prepare only, NOT to be run before the author's answer on
+# the deadline). Run AFTER the Texas ablation descriptive read (box_tx_descriptive_read_abl.sh) is in the book: the static roots
+# take their fingerprints from study <family>__descriptive_p2. Order as scope_ablation.txt.
+texas jisa_fd_abl_A4q_siren_vs_A1q
+texas jisa_fd_abl_A4q_siren_vs_A2q_siren
+texas jisa_fd_abl_A4q_siren_vs_A3q
+texas jisa_fd_abl_A4q_sphere_vs_A1q
+texas jisa_fd_abl_A4q_sphere_vs_A2q_sphere
+texas jisa_fd_abl_A4q_sphere_vs_A3q
+texas jisa_fd_abl_A5_siren_vs_A4q_siren
+texas jisa_fd_abl_A5_sphere_vs_A4q_sphere

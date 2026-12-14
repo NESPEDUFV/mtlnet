@@ -1,0 +1,12 @@
+florida · ensaio de jisa_ff_main_A4qb_sphere_vs_B4b_sphere__static (beac1680b651cde5)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_ff_main_A4qb_sphere_vs_B4b_sphere__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:A4qb_sphere-vs-B4b_sphere
+  partições      6, uma por execução: 214a51b2, 2b279711, 2fa273d1, 34319793, 40b1267f, 8aa65302
+  A4qb_sphere         réplicas [2000, 2001, 2003, 2007, 2013, 2100] · 87609 linhas · identidades ['0b477a17fb37', '1da57187b6bc', '95a32a5fd34a', 'a216c2fb908d', 'ab6b27017be9', 'b316b3359bda']
+  B4b_sphere         réplicas [2000, 2001, 2003, 2007, 2013, 2100] · 87609 linhas · identidades ['0f10ddca01b5', '2ffc02584ff6', '774d3b1773b2', '9602c63f2a88', 'd1c0cbca8472', 'fcb087628c91']
+  train_labels   {'A4qb_sphere': 5, 'B4b_sphere': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=6 execuções [(2000, 2000), (2001, 2001), (2003, 2003), (2007, 2007), (2013, 2013), (2100, 2100)] · pair_base=2000 ([design] da receita)
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

@@ -1,0 +1,48 @@
+16:36:29 WARNING mtlcheck.eval.ledger: (2ab445f59e4d, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (2ab445f59e4d, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (3239f5814513, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (3239f5814513, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (34d0ea7fe1c2, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (34d0ea7fe1c2, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (4e7d42361120, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (4e7d42361120, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (7ac53710db41, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (7ac53710db41, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (7ea4971c4e62, florida) já foi lido em 2026-11-02 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (7ea4971c4e62, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (0c3353502cc8, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0c3353502cc8, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (13149ee32940, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (13149ee32940, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (8a989300c467, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (8a989300c467, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (cc4badf96f30, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: (e68da84de778, florida) já foi lido em 2026-11-06 pelo estudo jisa_fe_main_A4q_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar florida tem de declarar que é segunda olhada nos mesmos usuários.
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (e68da84de778, florida) em 2026-11-06 — o teste externo deste par está gasto
+16:36:29 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (ffe9f4d3a748, florida) em 2026-11-06 — o teste externo deste par está gasto
+florida · família jisa_fe_ctrl_B4b_siren_vs_B0b (ac19468f240a6f24)
+  pooled B0b 31.7620 · B4b_siren 33.5272
+  cat B4b_siren vs B0b: +1.7584 [+1.5652, +1.9696] 90% · p_NI=0.0000 · SUPERIOR · δ*=-1.5652
+      +1.7584 [+1.5652, +1.9696] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -1.5652 · inferior abaixo de -1.9696 · TOST a partir de 0.2022
+      eixo de execução (§10.2): ±0.3229 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.2022 contra projetado [0.05, 0.3] · MDE@80% 0.3444 · ganho do pareamento 2.5×
+      mínimo de usuários por classe: 4000
+        classe 0: +1.3132 pp (0.2781 → 0.2912, 4908 usuários)
+        classe 1: +2.6634 pp (0.2345 → 0.2612, 6376 usuários)
+        classe 2: -0.2569 pp (0.3829 → 0.3803, 11129 usuários)
+        classe 3: +4.6819 pp (0.1269 → 0.1738, 4000 usuários)
+        classe 4: +1.7783 pp (0.1486 → 0.1664, 5118 usuários)
+        classe 5: +0.3852 pp (0.4105 → 0.4143, 7507 usuários)
+        classe 6: +1.7915 pp (0.6418 → 0.6597, 12521 usuários)
+  pooled B0b 50.7455 · B4b_siren 71.9297
+  reg B4b_siren vs B0b: +21.1842 [+20.4161, +22.0963] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-20.4161
+      +21.1842 [+20.4161, +22.0963] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -20.4161 · inferior abaixo de -22.0963 · TOST a partir de 0.8401
+      eixo de execução (§10.2): ±0.3058 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.8401 contra projetado [0.05, 0.3] · MDE@80% 1.4309 · ganho do pareamento 0.6×
+      B0b: ood_fraction 0.0066 · ood_hit_rate 0.0100 · full 0.5074 · indist 0.5107
+      B4b_siren: ood_fraction 0.0066 · ood_hit_rate 0.0307 · full 0.7191 · indist 0.7239
+  CO-PRIMÁRIA: HELD — reg superior ∧ cat superior, ambos a α cheio

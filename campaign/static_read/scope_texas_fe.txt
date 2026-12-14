@@ -1,0 +1,5 @@
+# Texas fe lines of the static read: run AFTER tonight's Texas fe descriptive read is in the book (study <family>__descriptive_p2).
+texas jisa_fe_main_A4q_siren_vs_B4b_siren
+texas jisa_fe_main_A4q_sphere_vs_B4b_sphere
+texas jisa_fe_ctrl_B4b_siren_vs_B0b
+texas jisa_fe_ctrl_B4b_sphere_vs_B0b

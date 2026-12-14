@@ -1,0 +1,12 @@
+california · ensaio de jisa_fe_ctrl_B4b_sphere_vs_B0b__static (0b75aa872d16a8b6)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_fe_ctrl_B4b_sphere_vs_B0b__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:B4b_sphere-vs-B0b
+  partições      3, uma por execução: 519bee40, 7ae7de5d, ae979be1
+  B0b            réplicas [0, 1, 7] · 90063 linhas · identidades ['017b2375994a', '1da6b6857fb6', '9f3041158852']
+  B4b_sphere         réplicas [0, 1, 7] · 90063 linhas · identidades ['6dc0388fac56', '6fc461a73d59', 'e4323c882de9']
+  train_labels   {'B0b': 5, 'B4b_sphere': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=3 execuções [(0, 0), (1, 1), (7, 7)]
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

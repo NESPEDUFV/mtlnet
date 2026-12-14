@@ -1,0 +1,50 @@
+07:01:53 WARNING mtlcheck.eval.ledger: (0d0b3f95ab8e, arizona) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0d0b3f95ab8e, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (22c876596bd2, arizona) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (22c876596bd2, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (4de85b418ddb, arizona) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (4de85b418ddb, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (747709121c63, arizona) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (747709121c63, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (7478a2dfdd5a, arizona) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (7478a2dfdd5a, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (bc0471b77c38, arizona) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (bc0471b77c38, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (1afbbcbd1823, arizona) já foi lido em 2026-11-03 pelo estudo jisa_ff_main_A4qb_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (1afbbcbd1823, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (2b75b95acba5, arizona) já foi lido em 2026-11-03 pelo estudo jisa_ff_main_A4qb_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (2b75b95acba5, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (8772f0f0628e, arizona) já foi lido em 2026-11-03 pelo estudo jisa_ff_main_A4qb_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (8772f0f0628e, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (d4e9d1feb614, arizona) já foi lido em 2026-11-03 pelo estudo jisa_ff_main_A4qb_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (d4e9d1feb614, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (e2491a4d63d6, arizona) já foi lido em 2026-11-03 pelo estudo jisa_ff_main_A4qb_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (e2491a4d63d6, arizona) em 2026-11-03 — o teste externo deste par está gasto
+07:01:53 WARNING mtlcheck.eval.ledger: (ebc7196998a9, arizona) já foi lido em 2026-11-03 pelo estudo jisa_ff_main_A4qb_siren_vs_B4b_siren. Este é um evento NOVO e vai para o livro; quem reportar arizona tem de declarar que é segunda olhada nos mesmos usuários.
+07:01:53 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (ebc7196998a9, arizona) em 2026-11-03 — o teste externo deste par está gasto
+arizona · família jisa_ff_asym_A4qb_siren_vs_A4q_siren (fa9d690c679cc5f6)
+  pooled A4q_siren 26.0258 · A4qb_siren 26.5739
+  cat A4qb_siren vs A4q_siren: +0.5464 [+0.2742, +0.8567] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-0.2742
+      +0.5464 [+0.2742, +0.8567] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.2742 · inferior abaixo de -0.8567 · TOST a partir de 0.2913
+      eixo de execução (§10.2): ±0.3969 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.2913 contra projetado [0.05, 0.3] · MDE@80% 0.4961 · ganho do pareamento 1.7×
+      mínimo de usuários por classe: 821
+        classe 0: +1.4208 pp (0.2429 → 0.2571, 1220 usuários)
+        classe 1: -0.0073 pp (0.0791 → 0.0790, 1148 usuários)
+        classe 2: -0.1624 pp (0.4416 → 0.4399, 2802 usuários)
+        classe 3: -0.8048 pp (0.0703 → 0.0623, 821 usuários)
+        classe 4: +1.7916 pp (0.2077 → 0.2256, 1287 usuários)
+        classe 5: +1.3189 pp (0.3643 → 0.3774, 1962 usuários)
+        classe 6: +0.2795 pp (0.4160 → 0.4188, 2883 usuários)
+  pooled A4q_siren 54.5720 · A4qb_siren 53.8402
+  reg A4qb_siren vs A4q_siren: -0.7318 [-0.8719, -0.5908] 90% · p_NI=0.0009 · NON_INFERIOR · δ*=+0.8719
+      -0.7318 [-0.8719, -0.5908] (90%) vs margin ±1.0: NON-INFERIOR within ±1.0 (and equivalent)
+      sensibilidade: δ=0.5: inferior · δ=1.0: non_inferior
+      δ crítico: não-inferior acima de +0.8719 · inferior abaixo de +0.5908 · TOST a partir de 0.1405
+      eixo de execução (§10.2): ±0.2417 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.1405 contra projetado [0.05, 0.3] · MDE@80% 0.2394 · ganho do pareamento 3.6×
+      A4q_siren: ood_fraction 0.0143 · ood_hit_rate 0.0124 · full 0.5455 · indist 0.5535
+      A4qb_siren: ood_fraction 0.0143 · ood_hit_rate 0.0119 · full 0.5382 · indist 0.5460
+  CO-PRIMÁRIA: HELD — reg non_inferior ∧ cat superior, ambos a α cheio

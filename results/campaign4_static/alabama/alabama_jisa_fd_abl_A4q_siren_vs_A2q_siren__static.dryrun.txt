@@ -1,0 +1,12 @@
+alabama · ensaio de jisa_fd_abl_A4q_siren_vs_A2q_siren__static (9ee0b858e4d5f7ce)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_fd_abl_A4q_siren_vs_A2q_siren__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:A4q_siren-vs-A2q_siren
+  partições      6, uma por execução: 638c356b, 6deab14a, a469348e, aa42add8, e14b05d3, e97d5fad
+  A2q_siren         réplicas [2000, 2001, 2003, 2007, 2013, 2100] · 23309 linhas · identidades ['1b720025690f', '2231d29c2f29', '84c7b3c3ec5b', 'b5a77a3582ce', 'b7cfe29628bc', 'd26659e3636a']
+  A4q_siren         réplicas [2000, 2001, 2003, 2007, 2013, 2100] · 23309 linhas · identidades ['32e10e241d6a', '42fc227e0430', '911f7a3e3eff', 'c8e7b80d64f1', 'e2f539d345bd', 'f93ed0afdfae']
+  train_labels   {'A2q_siren': 5, 'A4q_siren': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=6 execuções [(2000, 2000), (2001, 2001), (2003, 2003), (2007, 2007), (2013, 2013), (2100, 2100)] · pair_base=2000 ([design] da receita)
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

@@ -1,0 +1,44 @@
+11:26:58 WARNING mtlcheck.eval.ledger: (01d1e891bf4e, istanbul) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar istanbul tem de declarar que é segunda olhada nos mesmos usuários.
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (01d1e891bf4e, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: (0c10e4d944c4, istanbul) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar istanbul tem de declarar que é segunda olhada nos mesmos usuários.
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0c10e4d944c4, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: (32c2a25f9e0b, istanbul) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar istanbul tem de declarar que é segunda olhada nos mesmos usuários.
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (32c2a25f9e0b, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: (3878cea6c209, istanbul) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar istanbul tem de declarar que é segunda olhada nos mesmos usuários.
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (3878cea6c209, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: (74b7b034b9c1, istanbul) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar istanbul tem de declarar que é segunda olhada nos mesmos usuários.
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (74b7b034b9c1, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: (eef70c0fde14, istanbul) já foi lido em 2026-10-31 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar istanbul tem de declarar que é segunda olhada nos mesmos usuários.
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (eef70c0fde14, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0189af597e70, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (4f496a7f39bb, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (a3dfab070ef2, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (b8eddb01223c, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (ee66f7554f16, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+11:26:58 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (f08bb5d09e22, istanbul) em 2026-10-31 — o teste externo deste par está gasto
+istanbul · família jisa_fd_abl_A5_siren_vs_A4q_siren (00d153246e74e9bc)
+  pooled A4q_siren 29.5442 · A5_siren 26.7109
+  cat A5_siren vs A4q_siren: -2.8314 [-3.0357, -2.6352] 90% · p_NI=1.0000 (Holm 1.0000 → 1.0000) · INFERIOR · δ*=+3.0357
+      -2.8314 [-3.0357, -2.6352] (90%) vs margin ±1.0: INFERIOR (interval below −1.0)
+      sensibilidade: δ=0.5: inferior · δ=1.0: inferior
+      δ crítico: não-inferior acima de +3.0357 · inferior abaixo de +2.6352 · TOST a partir de 0.2003
+      eixo de execução (§10.2): ±0.4332 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.2003 contra projetado [0.05, 0.3] · MDE@80% 0.3411 · ganho do pareamento 2.5×
+      mínimo de usuários por classe: 4524
+        classe 0: -4.8004 pp (0.3644 → 0.3164, 11282 usuários)
+        classe 1: -1.3899 pp (0.1266 → 0.1127, 4524 usuários)
+        classe 2: -2.6052 pp (0.4854 → 0.4593, 21735 usuários)
+        classe 3: -1.6003 pp (0.2864 → 0.2703, 5790 usuários)
+        classe 4: -3.8041 pp (0.3888 → 0.3508, 17009 usuários)
+        classe 5: -2.1397 pp (0.1498 → 0.1284, 5322 usuários)
+        classe 6: -3.4932 pp (0.2667 → 0.2318, 5542 usuários)
+  pooled A4q_siren 71.3239 · A5_siren 69.6834
+  reg A5_siren vs A4q_siren: -1.6405 [-1.7524, -1.5299] 90% · p_NI=1.0000 (Holm 1.0000 → 1.0000) · INFERIOR · δ*=+1.7524
+      -1.6405 [-1.7524, -1.5299] (90%) vs margin ±1.0: INFERIOR (interval below −1.0)
+      sensibilidade: δ=0.5: inferior · δ=1.0: inferior
+      δ crítico: não-inferior acima de +1.7524 · inferior abaixo de +1.5299 · TOST a partir de 0.1112
+      eixo de execução (§10.2): ±0.0507 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.1112 contra projetado [0.05, 0.3] · MDE@80% 0.1895 · ganho do pareamento 4.5×
+      A4q_siren: ood_fraction 0.0005 · ood_hit_rate 0.0000 · full 0.7132 · indist 0.7136
+      A5_siren: ood_fraction 0.0005 · ood_hit_rate 0.0000 · full 0.6968 · indist 0.6972
+  CO-PRIMÁRIA: NOT_HELD — reg inferior e cat inferior

@@ -1,0 +1,17 @@
+alabama · família jisa_ff_asym_A4qb_sphere_vs_A4q_sphere__static (b260e320859a5574)
+  pooled A4q_sphere 24.5026 · A4qb_sphere 26.6700
+  cat A4qb_sphere vs A4q_sphere: +2.2464 [+1.1644, +3.2833] 90% · p_NI=0.0000 · SUPERIOR · δ*=-1.1644
+      +2.2464 [+1.1644, +3.2833] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0) · TOST NÃO reivindicável: meia-largura 1.0595 ≥ δ
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -1.1644 · inferior abaixo de -3.2833 · TOST a partir de 1.0595
+      eixo de execução (§10.2): ±1.6659 sobre 6 execuções (5 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 1.0595 contra projetado [0.05, 0.3] · MDE@80% 1.8046 · ganho do pareamento 0.5×
+      mínimo de usuários por classe: 278
+        classe 0: +1.4463 pp (0.3399 → 0.3544, 2562 usuários)
+        classe 1: +5.0790 pp (0.1403 → 0.1911, 1025 usuários)
+        classe 2: +0.6387 pp (0.3485 → 0.3549, 3293 usuários)
+        classe 3: -2.8023 pp (0.1632 → 0.1351, 278 usuários)
+        classe 4: +5.9666 pp (0.1372 → 0.1969, 1184 usuários)
+        classe 5: +0.5310 pp (0.4554 → 0.4607, 3635 usuários)
+        classe 6: +4.3123 pp (0.1306 → 0.1738, 848 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

@@ -1,0 +1,38 @@
+07:18:52 WARNING mtlcheck.eval.ledger: (017b2375994a, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:18:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (017b2375994a, california) em 2026-11-13 — o teste externo deste par está gasto
+07:18:52 WARNING mtlcheck.eval.ledger: (1da6b6857fb6, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:18:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (1da6b6857fb6, california) em 2026-11-13 — o teste externo deste par está gasto
+07:18:52 WARNING mtlcheck.eval.ledger: (9f3041158852, california) já foi lido em 2026-11-11 pelo estudo jisa_fd_main_A4q_siren_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:18:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (9f3041158852, california) em 2026-11-13 — o teste externo deste par está gasto
+07:18:52 WARNING mtlcheck.eval.ledger: (6dc0388fac56, california) já foi lido em 2026-11-13 pelo estudo jisa_fe_main_A4q_sphere_vs_B4b_sphere. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:18:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (6dc0388fac56, california) em 2026-11-13 — o teste externo deste par está gasto
+07:18:52 WARNING mtlcheck.eval.ledger: (6fc461a73d59, california) já foi lido em 2026-11-13 pelo estudo jisa_fe_main_A4q_sphere_vs_B4b_sphere. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:18:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (6fc461a73d59, california) em 2026-11-13 — o teste externo deste par está gasto
+07:18:52 WARNING mtlcheck.eval.ledger: (e4323c882de9, california) já foi lido em 2026-11-13 pelo estudo jisa_fe_main_A4q_sphere_vs_B4b_sphere. Este é um evento NOVO e vai para o livro; quem reportar california tem de declarar que é segunda olhada nos mesmos usuários.
+07:18:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (e4323c882de9, california) em 2026-11-13 — o teste externo deste par está gasto
+california · família jisa_fe_ctrl_B4b_sphere_vs_B0b (31f0d9412ad5df4c)
+  pooled B0b 28.0385 · B4b_sphere 30.0174
+  cat B4b_sphere vs B0b: +1.9754 [+1.8717, +2.0834] 90% · p_NI=0.0000 · SUPERIOR · δ*=-1.8717
+      +1.9754 [+1.8717, +2.0834] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -1.8717 · inferior abaixo de -2.0834 · TOST a partir de 0.1058
+      eixo de execução (§10.2): ±0.4759 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.1058 contra projetado [0.05, 0.3] · MDE@80% 0.1803 · ganho do pareamento 4.7×
+      mínimo de usuários por classe: 7850
+        classe 0: +3.1572 pp (0.2637 → 0.2952, 11518 usuários)
+        classe 1: +1.4353 pp (0.1481 → 0.1625, 11633 usuários)
+        classe 2: +0.4675 pp (0.4725 → 0.4772, 23734 usuários)
+        classe 3: +1.3728 pp (0.0713 → 0.0850, 7850 usuários)
+        classe 4: +1.9685 pp (0.1993 → 0.2190, 10423 usuários)
+        classe 5: +2.5032 pp (0.3560 → 0.3810, 14944 usuários)
+        classe 6: +2.9475 pp (0.4518 → 0.4812, 20307 usuários)
+  pooled B0b 31.4084 · B4b_sphere 49.1562
+  reg B4b_sphere vs B0b: +17.7478 [+17.3682, +18.1938] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-17.3682
+      +17.7478 [+17.3682, +18.1938] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -17.3682 · inferior abaixo de -18.1938 · TOST a partir de 0.4128
+      eixo de execução (§10.2): ±0.1269 sobre 3 execuções (2 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.4128 contra projetado [0.05, 0.3] · MDE@80% 0.7031 · ganho do pareamento 1.2×
+      B0b: ood_fraction 0.0043 · ood_hit_rate 0.0009 · full 0.3141 · indist 0.3154
+      B4b_sphere: ood_fraction 0.0043 · ood_hit_rate 0.0015 · full 0.4916 · indist 0.4937
+  CO-PRIMÁRIA: HELD — reg superior ∧ cat superior, ambos a α cheio

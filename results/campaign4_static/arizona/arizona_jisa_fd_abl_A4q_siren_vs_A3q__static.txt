@@ -1,0 +1,17 @@
+arizona · família jisa_fd_abl_A4q_siren_vs_A3q__static (02ff84cade2d29da)
+  pooled A3q 26.3819 · A4q_siren 27.7102
+  cat A4q_siren vs A3q: +1.2189 [+0.3750, +2.0449] 90% · p_NI=0.0000 · SUPERIOR · δ*=-0.3750
+      +1.2189 [+0.3750, +2.0449] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.3750 · inferior abaixo de -2.0449 · TOST a partir de 0.8350
+      eixo de execução (§10.2): ±2.3199 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.8350 contra projetado [0.05, 0.3] · MDE@80% 1.4221 · ganho do pareamento 0.6×
+      mínimo de usuários por classe: 446
+        classe 0: +0.4279 pp (0.2470 → 0.2512, 2525 usuários)
+        classe 1: +1.7284 pp (0.1132 → 0.1305, 966 usuários)
+        classe 2: +1.2654 pp (0.3296 → 0.3423, 4141 usuários)
+        classe 3: +1.4771 pp (0.2306 → 0.2454, 446 usuários)
+        classe 4: +1.5214 pp (0.2094 → 0.2246, 1074 usuários)
+        classe 5: +1.7145 pp (0.5369 → 0.5540, 5125 usuários)
+        classe 6: +1.1629 pp (0.1800 → 0.1917, 925 usuários)
+  CO-PRIMÁRIA: NOT_APPLICABLE — a família não tem as duas tarefas

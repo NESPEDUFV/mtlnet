@@ -1,0 +1,4 @@
+# AZ/IST Sphere2Vec-M static read (jisa 2026-11-15): run AFTER the sealed sequential read of the same lines is in the book
+# (g4_c4_read_s2v_azist.sh). Order: arizona, istanbul.
+arizona jisa_fd_main_A4q_sphere_vs_B0b
+istanbul jisa_fd_main_A4q_sphere_vs_B0b

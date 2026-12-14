@@ -1,0 +1,14 @@
+DESCRIPTIVE, P=2, NOT CONFIRMATORY; the protocol reader refuses P=2; author's decision 2026-11-12.
+family jisa_fd_main_A4q_siren_vs_B0b | state texas | pairs [0, 7] | no bootstrap, no interval, no verdict
+book: 4 fingerprints recorded under study 'jisa_fd_main_A4q_siren_vs_B0b__descriptive_p2' (cli._record_reads)
+
+[cat] A4q_siren - B0b  (pp; users shared by both pairs: 27603)
+  pair 0: B0b 29.7079 | A4q_siren 31.6791 | paired delta +1.9712
+  pair 7: B0b 29.5747 | A4q_siren 31.5643 | paired delta +1.9896
+  mean of the 2 paired deltas: +1.9804
+  arm values over both pairs: B0b 29.6429 | A4q_siren 31.6259
+[reg] A4q_siren - B0b  (pp; users shared by both pairs: 27603)
+  pair 0: B0b 38.7500 | A4q_siren 62.7234 | paired delta +23.9735
+  pair 7: B0b 38.8113 | A4q_siren 62.6206 | paired delta +23.8093
+  mean of the 2 paired deltas: +23.8914
+  arm values over both pairs: B0b 38.7807 | A4q_siren 62.6720

@@ -1,0 +1,12 @@
+florida · ensaio de jisa_fd_abl_A4q_siren_vs_A1q__static (bb6df3688767dcd7)
+  receita        /dados/poimtlnet/jisa_scripts/static_read/recipes_static/analysis_fd_abl_A4q_siren_vs_A1q__static.toml
+  δ=1.0 · níveis 0.9/0.95 · 10000 replicates · 10000 permutations · correção holm
+  família        cat:A4q_siren-vs-A1q
+  partições      3, uma por execução: 214a51b2, 34319793, 8aa65302
+  A1q            réplicas [2000, 2001, 2007] · 43730 linhas · identidades ['043d4e7445ec', '5a75a9eacbab', '700cf1bfa9f7']
+  A4q_siren         réplicas [2000, 2001, 2007] · 43730 linhas · identidades ['098f68f28614', '3e62f1778c3a', 'df9a9324f8de']
+  train_labels   {'A1q': 5, 'A4q_siren': 5} (o canário do §1 precisa deles por tarefa e fold)
+  canário §1     avaliado por fold nos dois braços, não disparou
+  escada §2a     P=3 execuções [(2000, 2000), (2001, 2001), (2007, 2007)] · pair_base=2000 ([design] da receita)
+
+  TODAS AS GUARDAS PASSAM. Nada foi lido — remova --dry-run para gastar a leitura.

@@ -1,0 +1,41 @@
+01:33:52 WARNING mtlcheck.eval.ledger: (0e4d43d0583f, texas) já foi lido em 2026-11-15 pelo estudo jisa_fd_abl_A4q_sphere_vs_A3q__descriptive_p3. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+01:33:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (0e4d43d0583f, texas) em 2026-11-17 — o teste externo deste par está gasto
+01:33:52 WARNING mtlcheck.eval.ledger: (146aa29dbd45, texas) já foi lido em 2026-11-15 pelo estudo jisa_fd_abl_A4q_sphere_vs_A3q__descriptive_p3. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+01:33:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (146aa29dbd45, texas) em 2026-11-17 — o teste externo deste par está gasto
+01:33:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (425b30b17edf, texas) em 2026-11-17 — o teste externo deste par está gasto
+01:33:52 WARNING mtlcheck.eval.ledger: (81cb0ae20c63, texas) já foi lido em 2026-11-15 pelo estudo jisa_fd_abl_A4q_sphere_vs_A3q__descriptive_p3. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+01:33:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (81cb0ae20c63, texas) em 2026-11-17 — o teste externo deste par está gasto
+01:33:52 WARNING mtlcheck.eval.ledger: (08cf53717c50, texas) já foi lido em 2026-11-15 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b__descriptive_p3. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+01:33:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (08cf53717c50, texas) em 2026-11-17 — o teste externo deste par está gasto
+01:33:52 WARNING mtlcheck.eval.ledger: (17a4cc672b15, texas) já foi lido em 2026-11-12 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b__descriptive_p2. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+01:33:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (17a4cc672b15, texas) em 2026-11-17 — o teste externo deste par está gasto
+01:33:52 WARNING mtlcheck.eval.ledger: (787460e740e0, texas) já foi lido em 2026-11-12 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b__descriptive_p2. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+01:33:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (787460e740e0, texas) em 2026-11-17 — o teste externo deste par está gasto
+01:33:52 WARNING mtlcheck.eval.ledger: (ee74fbeda806, texas) já foi lido em 2026-11-17 pelo estudo jisa_fd_main_A4q_sphere_vs_B0b. Este é um evento NOVO e vai para o livro; quem reportar texas tem de declarar que é segunda olhada nos mesmos usuários.
+01:33:52 WARNING mtlcheck.eval.ledger: LEITURA REGISTRADA: (ee74fbeda806, texas) em 2026-11-17 — o teste externo deste par está gasto
+texas · família jisa_fd_abl_A4q_sphere_vs_A3q (c25f672b75c7a632)
+  pooled A3q 31.8998 · A4q_sphere 32.1173
+  cat A4q_sphere vs A3q: +0.2422 [+0.1746, +0.3096] 90% · p_NI=0.0000 (Holm 0.0000 → 0.0000) · SUPERIOR · δ*=-0.1746
+      +0.2422 [+0.1746, +0.3096] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.1746 · inferior abaixo de -0.3096 · TOST a partir de 0.0675
+      eixo de execução (§10.2): ±0.7038 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.0675 contra projetado [0.05, 0.3] · MDE@80% 0.1150 · ganho do pareamento 7.4×
+      mínimo de usuários por classe: 9508
+        classe 0: +0.9993 pp (0.2928 → 0.3028, 14997 usuários)
+        classe 1: +0.3096 pp (0.3378 → 0.3409, 16287 usuários)
+        classe 2: -0.2572 pp (0.4435 → 0.4409, 25060 usuários)
+        classe 3: +0.3767 pp (0.2200 → 0.2237, 11822 usuários)
+        classe 4: +0.1985 pp (0.2109 → 0.2129, 9508 usuários)
+        classe 5: -0.1339 pp (0.4054 → 0.4040, 17116 usuários)
+        classe 6: +0.0291 pp (0.3227 → 0.3230, 16429 usuários)
+  pooled A3q 62.6749 · A4q_sphere 62.7262
+  reg A4q_sphere vs A3q: +0.0512 [+0.0130, +0.0876] 90% · p_NI=0.0000 · SUPERIOR · δ*=-0.0130
+      +0.0512 [+0.0130, +0.0876] (90%) vs margin ±1.0: SUPERIOR (non-inferior AND interval above 0)
+      sensibilidade: δ=0.5: superior · δ=1.0: superior
+      δ crítico: não-inferior acima de -0.0130 · inferior abaixo de -0.0876 · TOST a partir de 0.0373
+      eixo de execução (§10.2): ±0.1127 sobre 4 execuções (3 gl) — a única banda que encolhe com P; a manchete acima é o bootstrap por usuário
+      meia-largura 0.0373 contra projetado [0.05, 0.3] · MDE@80% 0.0636 · ganho do pareamento 13.4×
+      A3q: ood_fraction 0.0019 · ood_hit_rate 0.0179 · full 0.6267 · indist 0.6279
+      A4q_sphere: ood_fraction 0.0019 · ood_hit_rate 0.0173 · full 0.6272 · indist 0.6284
+  CO-PRIMÁRIA: HELD — reg superior ∧ cat superior, ambos a α cheio

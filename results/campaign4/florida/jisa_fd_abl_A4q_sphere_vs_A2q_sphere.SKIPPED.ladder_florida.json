@@ -1,0 +1,38 @@
+{
+  "estado": "florida",
+  "execucoes": [
+    [
+      2000,
+      2000
+    ],
+    [
+      2001,
+      2001
+    ],
+    [
+      2007,
+      2007
+    ],
+    [
+      2100,
+      2100
+    ]
+  ],
+  "margem": 1.0,
+  "veredito": {
+    "cat": {
+      "desfecho": "incompleto",
+      "execucoes": 4,
+      "meia_largura": 1.079256339275479,
+      "sd": 0.3926550914925481,
+      "sd_ucl": 0.6783509360625262
+    },
+    "reg": {
+      "desfecho": "para",
+      "execucoes": 4,
+      "meia_largura": 0.627503465315626,
+      "sd": 0.22829833990208948,
+      "sd_ucl": 0.39440821201484977
+    }
+  }
+}
