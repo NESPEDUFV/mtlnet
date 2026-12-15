@@ -298,5 +298,5 @@ Workshop version: CoUrb 2026, DOI [10.5753/courb.2026.22960](https://doi.org/10.
 
 ## Contact
 
-Vitor H. O. Silva, vitor.oliveira@ufv.br; Fabrício A. Silva, fabricio.asilva@ufv.br (Universidade Federal de
+Vitor H. O. Silva, vitor.h.oliveira@ufv.br; Fabrício A. Silva, fabricio.asilva@ufv.br (Universidade Federal de
 Viçosa, Florestal, MG, Brazil).
